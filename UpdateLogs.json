@@ -1,6 +1,56 @@
 {
-  "latest": 26112501,
+  "latest": 26112901,
   "list": [
+      {
+  "id": 26112901,
+  "title": "V4.63 Release Notes",
+  "date": "November 29 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Polishes, patches, and some new things.",
+  "updates": [
+    [
+      "Introducing the Image/Sprite Editor",
+      "verygood",
+      "You can now draw and animate images from the Draw tab in the morph GUI.<br />It has these tools: draw, fill, erase, shape, stamp decals, and draw/add frames, and background eraser."
+    ],
+    [
+      "M- Fixes issues with morph sounds.",
+      "good",
+      ""
+    ],
+     [
+      "Copying is now disabled by default.",
+      "good",
+      ""
+    ],
+     [
+      "Evens out the loudness of boomboxes/morphs.",
+      "good",
+      ""
+    ],
+      [
+      "Fixes audio browser and searching on console.",
+      "good",
+      ""
+    ],
+   [
+      "Fixes scrolling, dropdowns, and color picker.",
+      "good",
+      ""
+    ],
+   [
+      "Updates the help page.",
+      "good",
+      ""
+    ],
+   [
+      ";draw command now lets you upload and save the image.",
+      "good",
+      ""
+    ]
+  ]
+},
      {
   "id": 26112501,
   "title": "V4.62c Release Notes",
