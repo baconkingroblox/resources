@@ -1,904 +1,904 @@
 {
   "specialRanks": {
     "13skyboy": {
-      "text": "[Tumorian Certified]",
       "color": "#780CFF",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
-    },
-    "banana_artfully": {
-      "text": "[Guater Game]",
-      "color": "#A577FA",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "NoahTheDini2": {
-      "text": "[Your Average Kaiju Nerd]",
-      "color": "#62ACB8",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "hacksan4": {
-      "text": "[Friday Night Azu/EXEgoer]",
-      "color": "#e01d64",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "timtim625 ": {
-      "text": "[Sporkmaster Guy]",
-      "color": "#e01d1d",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "susybebito14": {
-      "text": "[#1 Numberfanagram Fan and Local Gubby]",
-      "color": "#FF0000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "igrek2301": {
-      "text": "[The EJTian]",
-      "color": "#a11212",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "diego028138": {
-      "text": "[The Drummer]",
-      "color": "#7703fc",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "goofynanna": {
-      "text": "[😂Pearson]",
-      "color": "#E33131",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "fortunatebenalt": {
-      "text": "--[☄️ Arguably TMP's Biggest Plutoverse Fan ☄️]--",
-      "color": "#DECBA0",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "karina_301": {
-      "text": "[The cosmic himself]",
-      "color": "#EEEEEE",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "atgauttp198": {
-      "text": "[The mroongray]",
-      "color": "#BF0000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "dom_duck9salt": {
-      "text": "[Kirbful Warror of The Stars]",
-      "color": "#ED409F",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "deelour8": {
-      "text": "[Certified PBSian]",
-      "color": "#70DE41",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "kindkindkind76": {
-      "text": "[UnCertified PBSian😈]",
-      "color": "#9D0606",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "xokowsarxo123": {
-      "text": "[The Warioware Guy]",
-      "color": "#2771D6",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "dogegamerbr71353": {
-      "text": "[The Alien Of The Vision]",
-      "color": "#99B449",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "mrflimflam": {
-      "text": "[Content Creator]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "leafception": {
-      "text": "[👑 Contest Winner 👑]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "niestrat996": {
-      "text": "[👑 Contest Winner 👑]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "edgarfrancisco632": {
-      "text": "[👑 Contest Winner 👑]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "niestrat998": {
-      "text": "[👑 Contest Winner 👑]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "b3e_leyy": {
-      "text": "[Content Creator]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "anmanman_gizma": {
-      "text": "[👑 Contest Winner 👑]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "remainings": {
-      "text": "[Content Creator]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "rosspandablox": {
-      "text": "[Content Creator] [Founder of CWRP]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "xxxxandxxxx": {
-      "text": "[Content Creator]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "officialfriendzy": {
-      "text": "[🔨Developer]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "carianhines2015": {
-      "text": "[🔨Developer]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "mafieux0": {
-      "text": "[🔨Developer]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "stupendous037": {
-      "text": "[🔨Developer]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "kingbj14jr": {
-      "text": "[Veteran]",
-      "color": "#0EFFB7",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "citrusdarling362": {
-      "text": "[Colorful ☆ Star]",
-      "color": "#FFADF8",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "london020617": {
-      "text": "[Limon]",
-      "color": "#34EB37",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "unknow_manidk": {
-      "text": "[The Unknown]",
-      "color": "#005F96",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "timtim625": {
-      "text": "[Sporkmaster]",
-      "color": "#E98E21",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "wsjikj": {
-      "text": "[Your Average Michael]",
-      "color": "#6F4E37",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "birthdaypartyzero": {
-      "text": "[My Finger Can Transform, Guess Which One]",
-      "color": "#27FF00",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "filippolipp0": {
-      "text": "[The Nintendoland Citizen]",
-      "color": "#C40000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "lowercase116": {
-      "text": "[An Twelve A Dozen Fan]",
-      "color": "#FF2500",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "taletwistfans3456": {
-      "text": "[Math x Projectmoon]",
-      "color": "#00B1FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "nethekou": {
-      "text": "[A YOLKMAN'S DILEMMA]",
-      "color": "#B5A9C6",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "motherlandcall": {
-      "text": "[Girly Garlin]",
-      "color": "#FF9EF9",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "pearlie_wut": {
-      "text": "[| Splatlandian Fountain Sealer |]",
-      "color": "#D500FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "kynniedoesthingz": {
-      "text": "[🍒 The Cherry Demon 😈]",
-      "color": "#E33460",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "r3ndom_n3obb": {
-      "text": "[Entropy]",
-      "color": "#89F336",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "justspongebobsalt": {
-      "text": "[#1 Evil Max Fan]",
-      "color": "#D5ABFF",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "yzriahangelcuchi": {
-      "text": "[IC Addict]",
-      "color": "#90EE90",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "lathan170315": {
-      "text": "Certified Roomsian",
-      "color": "#00FF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "tgtxjehhrt1": {
-      "text": "[Your Local Teeg]",
-      "color": "#4681F3",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "altaccount51828": {
-      "text": "[John Fandom]",
-      "color": "#EBEBEB",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "kaizerkulit12": {
-      "text": "[Certified Solarisian]",
-      "color": "#009EFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "boeing6637": {
-      "text": "[Train Guy]",
-      "color": "#FFFF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "rakrak80": {
-      "text": "[Blue Giant]",
-      "color": "#4444FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "jer_real": {
-      "text": "[Penny Crygor]",
-      "color": "#FC92F6",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "man65742": {
-      "text": "[#1 Teto Pear]",
-      "color": "#FF0045",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "blazedown": {
-      "text": "[Tung Tung Expert]",
-      "color": "#8B5A2B",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "nopsutapsu": {
-      "text": "[Top Aethos And Shucks Fan]",
-      "color": "#6295A8",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "angelanaradira": {
-      "text": "[Angela Anima]",
-      "color": "#A22FAE",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "cristofermauxd": {
-      "text": "[Number 1 Wega]",
-      "color": "#000000",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "shadowmilk1826": {
-      "text": "[#1 Total Drama Enjoyer]",
-      "color": "#508EA0",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "angelanaridara": {
-      "text": "[Angela Anima]",
-      "color": "#A22FAE",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "theroyalprince8": {
-      "text": "[Pringles God]",
-      "color": "#FFEB80",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "crazydaizy1021": {
-      "text": "[The 2763rd BFDI know-it-all]",
-      "color": "#FFFF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "laracookierunfan": {
-      "text": "[#1 Sorbet Shark Cookie Fan]",
-      "color": "#9FC3DC",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "starrblazer01": {
-      "text": "[BFDI expert Extrodinare]",
-      "color": "#11FF11",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "sneakybeat6": {
-      "text": "[🔨Developer]",
-      "color": "#0EFFB7",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "histoplas_6899": {
-      "text": "[La Peace]",
-      "color": "#A0AFFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "andy202132": {
-      "text": "[Certified Baldimore]",
-      "color": "#00FF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "szymekkopowicz": {
-      "text": "[Innovation Inc]",
-      "color": "#215CB5",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "mlgrandolboi": {
-      "text": "Prince of the Dark",
-      "color": "#00FF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "princesspunishergirl": {
-      "text": "#1 AHiT and BBU Fan",
-      "color": "#6800FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "jordanjh52013": {
-      "text": "”🎱Jeffy's Endless Aethos!🎱”",
-      "color": "#950606",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "4ulala65": {
-      "text": "[Ivan Beck]",
-      "color": "#00FF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "liligrandmother": {
-      "text": "[The Trollge Guy]",
-      "color": "#2D2D2D",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "behedoom_682": {
-      "text": "[The Overseer]",
-      "color": "#FF6464",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "digi040915": {
-      "text": "[Slime Rancher Enthusiast]",
-      "color": "#7732A8",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "expungedhehe36": {
-      "text": "[THE SILLY GOOBER]",
-      "color": "#FF0000",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "tomm344541": {
-      "text": "[Âmbar Enthusiast]",
-      "color": "#EE1111",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "whitewrxd": {
-      "text": "[Deltarune Fan]",
-      "color": "#FFFF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "nunu242402": {
-      "text": "[Maximum Overdrive]",
-      "color": "#0016FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "goobermaximus7": {
-      "text": "[Numberslop Guy]",
-      "color": "#FFDDDD",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "jim_computer055": {
-      "text": "[kindplayer]",
-      "color": "#00FF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "anidmaxmam": {
-      "text": "[The Real Numberlover3367]",
-      "color": "#777777",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "xndnxmdncjdj": {
-      "text": "[Pm 606 Addict]",
-      "color": "#FFFFFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "blicinhade1centi": {
-      "text": "[The Random Guy]",
-      "color": "#FBAABB",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "gwaceygoddess": {
-      "text": "[👾 G-177 Mimcal Mosquito 🦟]",
-      "color": "#41A137",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "pizza_tower19": {
-      "text": "[Coffee Lover]",
-      "color": "#582B10",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "hvhvvvnbvnbv": {
-      "text": "[CustomDecalGuy]",
-      "color": "#FFAAAA",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "chaztmo556": {
-      "text": "Topified Notcher",
-      "color": "#014D4E",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "agree4yhwh": {
-      "text": "[High octane🏎️]",
-      "color": "#000080",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "npc_94376": {
-      "text": "[Creepy]",
-      "color": "#FF0000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "yacofrey": {
-      "text": "[Fairhaven Street Racer]",
-      "color": "#2CB48C",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "demerick274": {
-      "text": "[Average Morph Maker]",
-      "color": "#A98DFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "justspots4alt": {
-      "text": "[Music Good Grief]",
-      "color": "#008000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "andria_chan0502": {
-      "text": "[God Of Boredom]",
-      "color": "#B4DD13",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "citrusdarling363": {
-      "text": "[Colorful ☆ Star]",
-      "color": "#FFADF8",
-      "rainbow": true,
-      "entireRainbow": false
-    },
-    "roveegabriel": {
-      "text": "[Void Prince]",
-      "color": "#7F00FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "mubarak_689426": {
-      "text": "[Baldi numberslop fan]",
-      "color": "#4B0082",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "meliracat": {
-      "text": "[Fourteen BFDI]",
-      "color": "#339C47",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "amongus_amongusx": {
-      "text": "[Scary]",
-      "color": "#FF0000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "lokihera2023": {
-      "text": "[TPOT Fan]",
-      "color": "#FFE900",
-      "rainbow": true,
-      "entireRainbow": true
-    },
-    "adnan_widad28": {
-      "text": "[OVERKILLED]",
-      "color": "#FF6800",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "thiaguinho201818": {
-      "text": "[Mr Badlimore]",
-      "color": "#00FF0A",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "chatxyxfddedtgf": {
-      "text": "[Random Scout]",
-      "color": "#006CFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "z0by82ouge": {
-      "text": "[Goodies]",
-      "color": "#0EFF00",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "danna59275": {
-      "text": "[Who is this?]",
-      "color": "#FD00FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "rauangames07": {
-      "text": "[Bear and YVSH Fan]",
-      "color": "#D565D3",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "baller_29841": {
-      "text": "[Steve]",
-      "color": "#63504A",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "papyrusmaster123": {
-      "text": "[Roaring Knight]",
-      "color": "#FFFFFF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "omarthe_bestgamer50": {
-      "text": "[Numberslop fan]",
-      "color": "#00E7FF",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "r3ndo_m": {
-      "text": "[Spiral Ray]",
-      "color": "#FFD6B1",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "mamabearsqiud": {
-      "text": "[A wega and bear fan]",
-      "color": "#46168F",
-      "rainbow": false,
-      "entireRainbow": false
+      "text": "[Tumorian Certified]"
     },
     "20th_centuryfox925": {
-      "text": "[Random from doors lover]",
       "color": "#5200FF",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Random from doors lover]"
     },
-    "wilk67380": {
-      "text": "[Polak Rodowity]",
-      "color": "#FFAAAA",
+    "4ulala65": {
+      "color": "#00FF00",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Ivan Beck]"
     },
-    "squiggy240": {
-      "text": "[Withered]",
-      "color": "#AE07A4",
+    "NoahTheDini2": {
+      "color": "#62ACB8",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Your Average Kaiju Nerd]"
     },
-    "taliwagg": {
-      "text": "[The DOORS Slopper]",
-      "color": "#797A7A",
+    "adnan_widad28": {
+      "color": "#FF6800",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[OVERKILLED]"
     },
-    "ilikecats_dogs0": {
-      "text": "[Cat Lover]",
-      "color": "#64AEFF",
+    "agree4yhwh": {
+      "color": "#000080",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
-    },
-    "puppywoofswoofs": {
-      "text": "[My Heart Bleeds Purple 💜]",
-      "color": "#8B56C0",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "kynniedoesstuff": {
-      "text": "[Totally Not a Dev 👀]",
-      "color": "#FF007B",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "gamebro914": {
-      "text": "[Wretched]",
-      "color": "#000000",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "supercylgs123": {
-      "text": "[#1 Deltarune And Undertale Fan]",
-      "color": "#3D120E",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "janiouzumakii": {
-      "text": "[Maltigi Mountain]",
-      "color": "#64FF64",
-      "rainbow": false,
-      "entireRainbow": false
-    },
-    "supercylas123": {
-      "text": "[Your Local Mr. Puzzles Fan]",
-      "color": "#6B6B6B",
-      "rainbow": false,
-      "entireRainbow": false
+      "text": "[High octane🏎️]"
     },
     "alt_max04": {
-      "text": "[A Big Pac-Man Lover]",
       "color": "#FFE700",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[A Big Pac-Man Lover]"
     },
-    "bambernades": {
-      "text": "[orange and green]",
-      "color": "#00FFB7",
+    "altaccount51828": {
+      "color": "#EBEBEB",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[John Fandom]"
+    },
+    "amongus_amongusx": {
+      "color": "#FF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Scary]"
+    },
+    "andria_chan0502": {
+      "color": "#B4DD13",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[God Of Boredom]"
+    },
+    "andy202132": {
+      "color": "#00FF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Certified Baldimore]"
+    },
+    "angelanaradira": {
+      "color": "#A22FAE",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Angela Anima]"
+    },
+    "angelanaridara": {
+      "color": "#A22FAE",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Angela Anima]"
+    },
+    "anidmaxmam": {
+      "color": "#777777",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Real Numberlover3367]"
+    },
+    "anmanman_gizma": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👑 Contest Winner 👑]"
+    },
+    "atgauttp198": {
+      "color": "#BF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The mroongray]"
     },
     "avarium7": {
-      "text": "[niche dude]",
       "color": "#808080",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[niche dude]"
     },
-    "marvinp1315": {
-      "text": "[PT And SMB Addict]",
-      "color": "#FF7F03",
-      "rainbow": false,
-      "entireRainbow": false
+    "b3e_leyy": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Content Creator]"
     },
-    "freddy952662": {
-      "text": "[Buy Me Coffee]",
-      "color": "#5C4033",
+    "baller_29841": {
+      "color": "#63504A",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Steve]"
     },
-    "rainbowpetalpop": {
-      "text": "[#1 Best Character Artist]",
-      "color": "#03FCF8",
+    "bambernades": {
+      "color": "#00FFB7",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[orange and green]"
     },
-    "tessemistt": {
-      "text": "[☁️ Living the Dream 🌸]",
-      "color": "#847CBA",
+    "banana_artfully": {
+      "color": "#A577FA",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Guater Game]"
     },
-    "ronte604": {
-      "text": "[The square root of three fan]",
-      "color": "#FF0000",
+    "behedoom_682": {
+      "color": "#FF6464",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Overseer]"
     },
-    "littlemonkeybrother1": {
-      "text": "[Dave And Bambi Veteran]",
-      "color": "#0004FF",
-      "rainbow": false,
-      "entireRainbow": false
+    "birthdaypartyzero": {
+      "color": "#27FF00",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[My Finger Can Transform, Guess Which One]"
     },
-    "martin27847": {
-      "text": "[Some Max Design Pro Hii]",
-      "color": "#0004FF",
+    "blazedown": {
+      "color": "#8B5A2B",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Tung Tung Expert]"
     },
-    "titanimatic": {
-      "text": "[🌊 Absolute Neptune 🪐]",
-      "color": "#1E3AAC",
+    "blicinhade1centi": {
+      "color": "#FBAABB",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Random Guy]"
     },
-    "mandelbrotkid": {
-      "text": "[The Shucky Master]",
-      "color": "#FF2763",
+    "boeing6637": {
+      "color": "#FFFF00",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[Train Guy]"
     },
-    "ycaromatheus2019": {
-      "text": "[Movieunleashers and Blood Debt fan]",
-      "color": "#FF0000",
+    "carianhines2015": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[🔨Developer]"
+    },
+    "chatxyxfddedtgf": {
+      "color": "#006CFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Random Scout]"
+    },
+    "chaztmo556": {
+      "color": "#014D4E",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "Topified Notcher"
+    },
+    "citrusdarling362": {
+      "color": "#FFADF8",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[Colorful ☆ Star]"
+    },
+    "citrusdarling363": {
+      "color": "#FFADF8",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Colorful ☆ Star]"
+    },
+    "crazydaizy1021": {
+      "color": "#FFFF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The 2763rd BFDI know-it-all]"
+    },
+    "cristofermauxd": {
+      "color": "#000000",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Number 1 Wega]"
+    },
+    "danna59275": {
+      "color": "#FD00FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Who is this?]"
+    },
+    "deelour8": {
+      "color": "#70DE41",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Certified PBSian]"
+    },
+    "demerick274": {
+      "color": "#A98DFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Average Morph Maker]"
+    },
+    "diego028138": {
+      "color": "#7703fc",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Drummer]"
+    },
+    "digi040915": {
+      "color": "#7732A8",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Slime Rancher Enthusiast]"
+    },
+    "dogegamerbr71353": {
+      "color": "#99B449",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Alien Of The Vision]"
+    },
+    "dom_duck9salt": {
+      "color": "#ED409F",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Kirbful Warror of The Stars]"
+    },
+    "edgarfrancisco632": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👑 Contest Winner 👑]"
     },
     "eren0929144": {
-      "text": "[The Polsat Fan]",
       "color": "#DB9D35",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Polsat Fan]"
     },
-    "maciej2409": {
-      "text": "[Da merczing]",
-      "color": "#00DE00",
-      "rainbow": false,
-      "entireRainbow": false
+    "expungedhehe36": {
+      "color": "#FF0000",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[THE SILLY GOOBER]"
     },
-    "roblox_user_9244127153": {
-      "text": "[Blocktales fan]",
-      "color": "#FFFF00",
+    "filippolipp0": {
+      "color": "#C40000",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Nintendoland Citizen]"
+    },
+    "fortunatebenalt": {
+      "color": "#DECBA0",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "--[☄️ Arguably TMP's Biggest Plutoverse Fan ☄️]--"
+    },
+    "freddy952662": {
+      "color": "#5C4033",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Buy Me Coffee]"
+    },
+    "gamebro914": {
+      "color": "#000000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Wretched]"
+    },
+    "goobermaximus7": {
+      "color": "#FFDDDD",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Numberslop Guy]"
+    },
+    "goofynanna": {
+      "color": "#E33131",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[😂Pearson]"
+    },
+    "gwaceygoddess": {
+      "color": "#41A137",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👾 G-177 Mimcal Mosquito 🦟]"
+    },
+    "hacksan4": {
+      "color": "#e01d64",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Friday Night Azu/EXEgoer]"
+    },
+    "histoplas_6899": {
+      "color": "#A0AFFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[La Peace]"
+    },
+    "hvhvvvnbvnbv": {
+      "color": "#FFAAAA",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[CustomDecalGuy]"
+    },
+    "igrek2301": {
+      "color": "#a11212",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The EJTian]"
+    },
+    "ilikecats_dogs0": {
+      "color": "#64AEFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Cat Lover]"
+    },
+    "janiouzumakii": {
+      "color": "#64FF64",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Maltigi Mountain]"
+    },
+    "jer_real": {
+      "color": "#FC92F6",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Penny Crygor]"
     },
     "jibbybibbyboop": {
-      "text": "[The Temulastic Factory]",
       "color": "#0000FF",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Temulastic Factory]"
+    },
+    "jim_computer055": {
+      "color": "#00FF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[kindplayer]"
+    },
+    "jordanjh52013": {
+      "color": "#950606",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "”🎱Jeffy's Endless Aethos!🎱”"
+    },
+    "justspongebobsalt": {
+      "color": "#D5ABFF",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[#1 Evil Max Fan]"
+    },
+    "justspots4alt": {
+      "color": "#008000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Music Good Grief]"
+    },
+    "kaizerkulit12": {
+      "color": "#009EFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Certified Solarisian]"
+    },
+    "karina_301": {
+      "color": "#EEEEEE",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The cosmic himself]"
+    },
+    "kindkindkind76": {
+      "color": "#9D0606",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[UnCertified PBSian😈]"
+    },
+    "kingbj14jr": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Veteran]"
+    },
+    "kynniedoesstuff": {
+      "color": "#FF007B",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Totally Not a Dev 👀]"
+    },
+    "kynniedoesthingz": {
+      "color": "#8659CF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[🎉 #1 Event Hoster 🔥]"
+    },
+    "laracookierunfan": {
+      "color": "#9FC3DC",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[#1 Sorbet Shark Cookie Fan]"
+    },
+    "lathan170315": {
+      "color": "#00FF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "Certified Roomsian"
+    },
+    "leafception": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👑 Contest Winner 👑]"
+    },
+    "liligrandmother": {
+      "color": "#2D2D2D",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Trollge Guy]"
     },
     "littlebeehelper": {
-      "text": "[The Roaring Knight]",
       "color": "#FFFFFF",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[The Roaring Knight]"
+    },
+    "littlemonkeybrother1": {
+      "color": "#0004FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Dave And Bambi Veteran]"
+    },
+    "lokihera2023": {
+      "color": "#FFE900",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[TPOT Fan]"
+    },
+    "london020617": {
+      "color": "#34EB37",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Limon]"
+    },
+    "lowercase116": {
+      "color": "#FF2500",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[An Twelve A Dozen Fan]"
+    },
+    "maciej2409": {
+      "color": "#00DE00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Da merczing]"
+    },
+    "mafieux0": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[🔨Developer]"
+    },
+    "mamabearsqiud": {
+      "color": "#46168F",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[A wega and bear fan]"
+    },
+    "man65742": {
+      "color": "#FF0045",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[#1 Teto Pear]"
+    },
+    "mandelbrotkid": {
+      "color": "#FF2763",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Shucky Master]"
+    },
+    "martin27847": {
+      "color": "#0004FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Some Max Design Pro Hii]"
+    },
+    "marvinp1315": {
+      "color": "#FF7F03",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[PT And SMB Addict]"
+    },
+    "meliracat": {
+      "color": "#339C47",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Fourteen BFDI]"
+    },
+    "mlgrandolboi": {
+      "color": "#00FF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "Prince of the Dark"
+    },
+    "motherlandcall": {
+      "color": "#FF9EF9",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Girly Garlin]"
+    },
+    "mrflimflam": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Content Creator]"
+    },
+    "mubarak_689426": {
+      "color": "#4B0082",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Baldi numberslop fan]"
+    },
+    "nethekou": {
+      "color": "#B5A9C6",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[A YOLKMAN'S DILEMMA]"
+    },
+    "niestrat996": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👑 Contest Winner 👑]"
+    },
+    "niestrat998": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[👑 Contest Winner 👑]"
+    },
+    "nopsutapsu": {
+      "color": "#6295A8",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[Top Aethos And Shucks Fan]"
+    },
+    "npc_94376": {
+      "color": "#FF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Creepy]"
+    },
+    "nunu242402": {
+      "color": "#0016FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Maximum Overdrive]"
+    },
+    "officialfriendzy": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[🔨Developer]"
+    },
+    "omarthe_bestgamer50": {
+      "color": "#00E7FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Numberslop fan]"
+    },
+    "papyrusmaster123": {
+      "color": "#FFFFFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Roaring Knight]"
+    },
+    "pearlie_wut": {
+      "color": "#D500FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[| Splatlandian Fountain Sealer |]"
+    },
+    "pizza_tower19": {
+      "color": "#582B10",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Coffee Lover]"
     },
     "princesr140": {
-      "text": "[BFDI Fan]",
       "color": "#FF5B4F",
+      "entireRainbow": false,
       "rainbow": false,
-      "entireRainbow": false
+      "text": "[BFDI Fan]"
+    },
+    "princesspunishergirl": {
+      "color": "#6800FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "#1 AHiT and BBU Fan"
+    },
+    "puppywoofswoofs": {
+      "color": "#8B56C0",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[My Heart Bleeds Purple 💜]"
+    },
+    "r3ndo_m": {
+      "color": "#FFD6B1",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Spiral Ray]"
+    },
+    "r3ndom_n3obb": {
+      "color": "#89F336",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Entropy]"
+    },
+    "rainbowpetalpop": {
+      "color": "#03FCF8",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[#1 Best Character Artist]"
+    },
+    "rakrak80": {
+      "color": "#4444FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Blue Giant]"
+    },
+    "rauangames07": {
+      "color": "#D565D3",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Bear and YVSH Fan]"
+    },
+    "remainings": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Content Creator]"
+    },
+    "roblox_user_9244127153": {
+      "color": "#FFFF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Blocktales fan]"
+    },
+    "ronte604": {
+      "color": "#FF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The square root of three fan]"
+    },
+    "rosspandablox": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Content Creator] [Founder of CWRP]"
+    },
+    "roveegabriel": {
+      "color": "#7F00FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Void Prince]"
+    },
+    "shadowmilk1826": {
+      "color": "#508EA0",
+      "entireRainbow": true,
+      "rainbow": true,
+      "text": "[#1 Total Drama Enjoyer]"
+    },
+    "sneakybeat6": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[🔨Developer]"
+    },
+    "squiggy240": {
+      "color": "#AE07A4",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Withered]"
+    },
+    "starrblazer01": {
+      "color": "#11FF11",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[BFDI expert Extrodinare]"
+    },
+    "stupendous037": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[🔨Developer]"
+    },
+    "supercylas123": {
+      "color": "#6B6B6B",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Your Local Mr. Puzzles Fan]"
+    },
+    "supercylgs123": {
+      "color": "#3D120E",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[#1 Deltarune And Undertale Fan]"
+    },
+    "susybebito14": {
+      "color": "#FF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[#1 Numberfanagram Fan and Local Gubby]"
+    },
+    "szymekkopowicz": {
+      "color": "#215CB5",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Innovation Inc]"
+    },
+    "taletwistfans3456": {
+      "color": "#00B1FF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Math x Projectmoon]"
+    },
+    "taliwagg": {
+      "color": "#797A7A",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The DOORS Slopper]"
+    },
+    "tessemistt": {
+      "color": "#847CBA",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[☁️ Living the Dream 🌸]"
+    },
+    "tgtxjehhrt1": {
+      "color": "#4681F3",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Your Local Teeg]"
+    },
+    "theroyalprince8": {
+      "color": "#FFEB80",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Pringles God]"
+    },
+    "thiaguinho201818": {
+      "color": "#00FF0A",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Mr Badlimore]"
+    },
+    "timtim625": {
+      "color": "#E98E21",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Sporkmaster]"
+    },
+    "timtim625 ": {
+      "color": "#e01d1d",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Sporkmaster Guy]"
+    },
+    "titanimatic": {
+      "color": "#1E3AAC",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[🌊 Absolute Neptune 🪐]"
+    },
+    "tomm344541": {
+      "color": "#EE1111",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Âmbar Enthusiast]"
+    },
+    "unknow_manidk": {
+      "color": "#005F96",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Unknown]"
+    },
+    "whitewrxd": {
+      "color": "#FFFF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Deltarune Fan]"
+    },
+    "wilk67380": {
+      "color": "#FFAAAA",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Polak Rodowity]"
+    },
+    "wsjikj": {
+      "color": "#6F4E37",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Your Average Michael]"
+    },
+    "xndnxmdncjdj": {
+      "color": "#FFFFFF",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Pm 606 Addict]"
+    },
+    "xokowsarxo123": {
+      "color": "#2771D6",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[The Warioware Guy]"
+    },
+    "xxxxandxxxx": {
+      "color": "#0EFFB7",
+      "entireRainbow": false,
+      "rainbow": true,
+      "text": "[Content Creator]"
+    },
+    "yacofrey": {
+      "color": "#2CB48C",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Fairhaven Street Racer]"
+    },
+    "ycaromatheus2019": {
+      "color": "#FF0000",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Movieunleashers and Blood Debt fan]"
+    },
+    "yzriahangelcuchi": {
+      "color": "#90EE90",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[IC Addict]"
+    },
+    "z0by82ouge": {
+      "color": "#0EFF00",
+      "entireRainbow": false,
+      "rainbow": false,
+      "text": "[Goodies]"
     }
   },
   "staffRank": {
     "2": {
-      "text": "[Trial Mod]",
       "color": "#2ecc71",
-      "rainbow": false
-    },
-    "3": {
-      "text": "[Moderator]",
-      "color": "#f1c40f",
-      "rainbow": false
-    },
-    "5": {
-      "text": "[🔨Lead Admin🔨]",
-      "color": "#1abc9c",
-      "rainbow": false
-    },
-    "6": {
-      "text": "[🔨Assistant Head Manager🔨]",
-      "color": "#11806a",
-      "rainbow": false
-    },
-    "7": {
-      "text": "[🔨Head Manager🔨]",
-      "color": "#1f8b4c",
-      "rainbow": false
-    },
-    "8": {
-      "text": "[🔨Assistant Owner👑]",
-      "color": "#56d3da",
-      "rainbow": false
+      "rainbow": false,
+      "text": "[Trial Mod]"
     },
     "254": {
-      "text": "[🔨Alt | Owner👑]",
       "color": "#3471FF",
-      "rainbow": true
+      "rainbow": true,
+      "text": "[🔨Alt | Owner👑]"
     },
     "255": {
-      "text": "[🔨Owner👑]",
       "color": "#3471FF",
-      "rainbow": true
+      "rainbow": true,
+      "text": "[🔨Owner👑]"
+    },
+    "3": {
+      "color": "#f1c40f",
+      "rainbow": false,
+      "text": "[Moderator]"
+    },
+    "5": {
+      "color": "#1abc9c",
+      "rainbow": false,
+      "text": "[🔨Lead Admin🔨]"
+    },
+    "6": {
+      "color": "#11806a",
+      "rainbow": false,
+      "text": "[🔨Assistant Head Manager🔨]"
+    },
+    "7": {
+      "color": "#1f8b4c",
+      "rainbow": false,
+      "text": "[🔨Head Manager🔨]"
+    },
+    "8": {
+      "color": "#56d3da",
+      "rainbow": false,
+      "text": "[🔨Assistant Owner👑]"
     }
   }
 }
