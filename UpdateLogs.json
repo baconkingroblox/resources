@@ -1,6 +1,36 @@
 {
-  "latest": 26112901,
+  "latest": 26120501,
   "list": [
+   {
+  "id": 26120101,
+  "title": "V4.64 Release Notes",
+  "date": "December 5 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "More peak updates",
+  "updates": [
+    [
+      "Introducing Morph Effects",
+      "verygood",
+      "You can now add aura/particles/projectiles, and movement effects to your morphs/emotes.<br />Some effects/presets cost BaCoins, custom ones require supporter!.<br />And there's a moods button (at the hotbar) that works for all morphs."
+    ],
+     [
+      "Adds overhead status (AFK, Editing Morph, In Market) and selectable ones (IC, OOC, RP)",
+      "good",
+      ""
+    ],
+     [
+      "Addsa a height scale option for spritesheets.",
+      "good",
+      ""
+    ],
+      [
+      "Small GUI improvements (morph library)",
+      "good",
+      ""
+    ]
+  ]
+},
      {
   "id": 26120101,
   "title": "V4.63a Release Notes",
