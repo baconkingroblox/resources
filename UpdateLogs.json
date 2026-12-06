@@ -1,6 +1,46 @@
 {
-  "latest": 26120601,
+  "latest": 26120602,
   "list": [
+      {
+  "id": 26120602,
+  "title": "V4.64b Release Notes",
+  "date": "December 6 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Fixes/patches",
+  "updates": [
+    [
+      "Adds a vertical offset option for emote effects/projectiles.",
+      "good",
+      ""
+    ],
+     [
+      "Patches/removes the ability to size your morph bigger than what your tier allows via width/height scale.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes audio trim not working for side states.",
+      "good",
+      ""
+    ],
+      [
+      "Fixes :lock::mute:'s not showing on nametags when they should.",
+      "good",
+      ""
+    ],
+    [
+      "Fixes brush sizes in image editor/draw tool.",
+      "good",
+      ""
+    ],
+    [
+      "Updates city expansion dev place (v4.6 to v4.64b) (GUIs like morph and topbar)",
+      "good",
+      ""
+    ]
+  ]
+},
       {
   "id": 26120601,
   "title": "V4.64a Release Notes",
