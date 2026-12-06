@@ -1,6 +1,36 @@
 {
-  "latest": 26120501,
+  "latest": 26120601,
   "list": [
+      {
+  "id": 26120601,
+  "title": "V4.64a Release Notes",
+  "date": "December 6 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Some fixes and new stuff",
+  "updates": [
+    [
+      "Adds new emote body motion effects: Rocking, Figure Eight, Heartbeat, Squishy, Zoom.",
+      "verygood",
+      ""
+    ],
+     [
+      "Fixes issues with 4-sided morphs.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes boomboxes not playing after unmuting.",
+      "good",
+      ""
+    ],
+      [
+      "Performance/FPS improvements.",
+      "good",
+      ""
+    ]
+  ]
+},
    {
   "id": 26120101,
   "title": "V4.64 Release Notes",
@@ -20,7 +50,7 @@
       ""
     ],
      [
-      "Addsa a height scale option for spritesheets.",
+      "Adds a height scale option for spritesheets.",
       "good",
       ""
     ],
