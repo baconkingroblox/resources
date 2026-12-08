@@ -1,6 +1,41 @@
 {
-  "latest": 26120602,
+  "latest": 26120901,
   "list": [
+      {
+  "id": 26120901,
+  "title": "V4.64v Release Notes",
+  "date": "December 9 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Improvements/polishes",
+  "updates": [
+    [
+      "Improves GUIs/UX, mainly the morph, draw, and animator gui.",
+      "good",
+      "> Less clunky on mobile. If this made it harder, then i apologise"
+    ],
+     [
+      "Adds layers for the draw/image editor tool.",
+      "good",
+      ""
+    ],
+     [
+      "Adds left/right sides to emotes",
+      "good",
+      ""
+    ],
+      [
+      "Adds a rule regarding 'Fandom Mobbing'",
+      "good",
+      "Ganging up on, hunting down, mass-targeting, or telling players to leave or die for wearing SFW fandom morphs (such as Emoji Cat, Sprunki, Furry, or any other fandom), as well as organizing 'anti-[fandom]' raids, is strictly prohibited. I<br />If you believe a morph actually breaks the rules, report it to staff instead of harassing the player yourself."
+    ],
+    [
+      "Fixes an issue where you couldn't hear some boomboxes after unmuting.",
+      "good",
+      ""
+    ]
+  ]
+},
       {
   "id": 26120602,
   "title": "V4.64b Release Notes",
