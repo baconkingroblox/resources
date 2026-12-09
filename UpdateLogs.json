@@ -1,6 +1,41 @@
 {
-  "latest": 26120901,
+  "latest": 26120902,
   "list": [
+     {
+  "id": 26120902,
+  "title": "V4.64d Release Notes",
+  "date": "December 9 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Improvements/polishes and new stuff",
+  "updates": [
+    [
+      "Morph GUI Improvements",
+      "verygood",
+      "You can now import your spritesheet frames to the draw tool.<br />Draw tool - inserting decal/image as frame has been made easier<br />Added a guide for animating, and updated the help page."
+    ],
+     [
+      "Adds particle motion (for motion/emote effects), option to move while emoting, and option to return to idle when emote done.",
+      "good",
+      ""
+    ],
+     [
+      "Adds left/right sides to emotes",
+      "good",
+      ""
+    ],
+      [
+      "Fixes particles disappearing on join/rejoin.",
+      "good",
+      ""
+    ],
+    [
+      "Some performance improvements",
+      "good",
+      "Animated morph rendering, noticeable improvements on low-end devices. Morphing may take little bit (1-2s) longer."
+    ]
+  ]
+},
       {
   "id": 26120901,
   "title": "V4.64c Release Notes",
@@ -12,7 +47,7 @@
     [
       "Improves GUIs/UX, mainly the morph, draw, and animator gui.",
       "good",
-      "> Less clunky on mobile. If this made it harder, then i apologise"
+      "Less clunky on mobile. If this made it harder, then i apologise"
     ],
      [
       "Adds layers for the draw/image editor tool.",
