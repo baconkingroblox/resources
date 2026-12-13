@@ -1,6 +1,36 @@
 {
-  "latest": 26120902,
+  "latest": 26121301,
   "list": [
+      {
+  "id": 26121301,
+  "title": "V4.64e Release Notes",
+  "date": "December 13 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "very unfortunate",
+  "updates": [
+    [
+      "Due to roblox's policies/requirements, we had to add a 1 minute cooldown to text signs, rp names, message commands, etc.",
+      "bad",
+      "In exchange for that, we'll be adding more items and ways to express in future updates. while staying compliant within these awful requirements"
+    ],
+     [
+      "The draw tool has been moved to a separate 16+ place",
+      "bad",
+      "Roblox changed their policies/requirements for that as well. cmon man..... roblox why you doing this :("
+    ],
+     [
+      "Adds anti alias (smooth brush) to draw tool",
+      "good",
+      ""
+    ],
+      [
+      "Adds a Windows 98 theme to adonis admin",
+      "good",
+      ""
+    ]
+  ]
+},
      {
   "id": 26120902,
   "title": "V4.64d Release Notes",
