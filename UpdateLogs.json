@@ -1,6 +1,31 @@
 {
-  "latest": 26121501,
+  "latest": 26121502,
   "list": [
+     {
+  "id": 26121502,
+  "title": "V4.65a Release Notes",
+  "date": "December 15 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "small features",
+  "updates": [
+    [
+      "Adds new particle effects to emotes.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes issues with drawings not saving properly.",
+      "good",
+      ""
+    ],
+     [
+      "You can now browse decals from your public inventory in the image library.",
+      "good",
+      ""
+    ]
+  ]
+},
      {
   "id": 26121501,
   "title": "V4.65 Release Notes",
