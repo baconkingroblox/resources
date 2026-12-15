@@ -1,6 +1,36 @@
 {
-  "latest": 26121301,
+  "latest": 26121501,
   "list": [
+     {
+  "id": 26121501,
+  "title": "V4.65 Release Notes",
+  "date": "December 15 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "some fixes and a new thing",
+  "updates": [
+    [
+      "Adds a server list GUI. It also lets you create/join private rooms with codes.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes an issue where <1h playtime restrictions would apply despite having more than 1h playtime.",
+      "good",
+      ""
+    ],
+     [
+      "Adds a 1 minute cooldown to remaining commands that broadcast editable text",
+      "kindabad",
+      ""
+    ],
+      [
+      "pm command no longer supports replying",
+      "kindabad",
+      ""
+    ]
+  ]
+},
       {
   "id": 26121301,
   "title": "V4.64e Release Notes",
