@@ -10,12 +10,22 @@
   "description": "small features",
   "updates": [
     [
-      "Adds new particle effects to emotes.",
+      "Adds new patterns to emote effects.",
+      "good",
+      "Laser Beam, Sweeping Laser, Sky Strike, "
+    ],
+     [
+      "Adds new presets to emote effects.",
+      "good",
+      "Hyper Laser, Twin Lasers, Orbital Strike"
+    ],
+     [
+      "Fixes issues with drawings not saving properly.",
       "good",
       ""
     ],
      [
-      "Fixes issues with drawings not saving properly.",
+      "Fixes block feature not working.",
       "good",
       ""
     ],
