@@ -1,6 +1,56 @@
 {
-  "latest": 26121502,
+  "latest": 26121601,
   "list": [
+     {
+  "id": 26121601,
+  "title": "V4.65b Release Notes",
+  "date": "December 16 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "features/fixes",
+  "updates": [
+    [
+      "Adds trail effects to morphs. Presets and custom.",
+      "good",
+      ""
+    ],
+     [
+      "Adds the ability to add multiple image id's to custom particle effects",
+      "good",
+      ""
+    ],
+     [
+      "Fixes 'who can chat' not always showing in the server list.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes some community morphs not being morphable.",
+      "good",
+      ""
+    ],
+     [
+      "Adds an audio pileup option to morph sounds.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes playtime not saving sometimes.",
+      "good",
+      ""
+    ],
+     [
+      "Fixes auto localization/translation of GUIs.",
+      "good",
+      ""
+    ],
+     [
+      "Some user experience improvements (menu and morph button).",
+      "good",
+      ""
+    ]
+  ]
+},
      {
   "id": 26121502,
   "title": "V4.65a Release Notes",
