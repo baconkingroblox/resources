@@ -1,6 +1,76 @@
 {
-  "latest": 26121601,
+  "latest": 26122201,
   "list": [
+    {
+  "id": 26122201,
+  "title": "V4.66 Release Notes",
+  "date": "December 22 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Tag Mode, nametag customization, Baldi's Cornfield map, Phase Bar HUD, custom trails, and library/editor QoL.",
+  "updates": [
+    [
+      "Introducing Tag Mode",
+      "verygood",
+      "It allows you to tag and be tagged by morph particles and toy props, if both players have Tag Mode enabled.\nThe Bubble Shield tool blocks incoming tags, and food props/items can refill your meter.\nWhen your Tag meter reaches 0 (Tagged Out), the flop mood (or flop/tagged state) is activated.\nGood for playful tag and action RPs."
+    ],
+    [
+      "Adds more customization to nametags, such as title card style, stat bars, badges/dividers, and layout order.",
+      "verygood",
+      ""
+    ],
+    [
+      "New map: Baldi's Cornfield",
+      "verygood",
+      ""
+    ],
+    [
+      "Adds a phase bar HUD that lets you add up to 5 saves you can quickly change to.",
+      "verygood",
+      ""
+    ],
+    [
+      "Adds custom trail texture / more trail customization for supporter!.",
+      "good",
+      ""
+    ],
+    [
+      "You can now update your existing community sets, rather than re-uploading each version.",
+      "good",
+      ""
+    ],
+    [
+      "Adds Most Saved/Newest sorts to community morphs.",
+      "good",
+      ""
+    ],
+    [
+      "You can now remove morphs/audios from history/recents.",
+      "good",
+      ""
+    ],
+    [
+      "Adds filters like animated, 4-sided, sounds, effects to saves/recents.",
+      "good",
+      ""
+    ],
+    [
+      "You can now copy image/settings to sides of emote slots instead of just front.",
+      "good",
+      ""
+    ],
+    [
+      "When morphing into a saved, community, or recent/history morph, its nametag auto applies, unless the nametag cooldown is active.",
+      "good",
+      ""
+    ],
+    [
+      "Melee/weapon items have been replaced with toy items, which can be used for tag mode.",
+      "okay",
+      ""
+    ]
+  ]
+},
      {
   "id": 26121601,
   "title": "V4.65b Release Notes",
