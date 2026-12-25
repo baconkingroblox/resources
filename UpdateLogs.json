@@ -1,6 +1,36 @@
 {
-  "latest": 26122201,
+  "latest": 26122501,
   "list": [
+    {
+  "id": 26122501,
+  "title": "V4.66a Release Notes",
+  "date": "December 25 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Patches/fixes",
+  "updates": [
+    [
+      "Fixes water at the beach map",
+      "good",
+      ""
+    ],
+    [
+      "Fixes nametags not saving properly",
+      "good",
+      ""
+    ],
+      [
+      "Replaces MFD/EASI with Rayfield/Rotector",
+      "good",
+      "They have a better appeal process."
+    ],
+      [
+      "Dynamic heads (roblox ones) are now replaced with classic faces.",
+      "good",
+      ""
+    ]
+  ]
+},
     {
   "id": 26122201,
   "title": "V4.66 Release Notes",
