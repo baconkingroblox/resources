@@ -1,6 +1,56 @@
 {
-  "latest": 26122501,
+  "latest": 26123101,
   "list": [
+      {
+  "id": 26123101,
+  "title": "V4.67 Release Notes",
+  "date": "December 31 2026",
+  "imageBanner": "rbxassetid://16486648968",
+  "bannerColor": "#ffffff",
+  "description": "Last update of 2026...?",
+  "updates": [
+    [
+      "New map: Board Games (Chess, Checkers, Snakes and Ladders)",
+      "good",
+      "Tic tac toe, connect four, and more will be added in future updates."
+    ],
+    [
+      "Removes chat spam detection.",
+      "good",
+      "Might re-add if things go south"
+    ],
+      [
+      "Adds a 'Looking for RP' status.",
+      "good",
+      ""
+    ],
+      [
+      "Adds an exaggerated movement style.",
+      "good",
+      ""
+    ],
+      [
+      "Adds speed and flip customization to moods.",
+      "good",
+      ""
+    ],
+      [
+      "Fixes nametag not saving for some players.",
+      "good",
+      ""
+    ],
+      [
+      "Small GUI/menu polishes.",
+      "good",
+      ""
+    ],
+     [
+      "You can now morph when sitting/walking if you're already morphed. if not, the cooldown won't apply so you don't have to wait.",
+      "good",
+      ""
+    ]
+  ]
+},
     {
   "id": 26122501,
   "title": "V4.66a Release Notes",
