@@ -1,1542 +1,1602 @@
 {
-  "latest": 26123101,
+  "latest": 27010101,
   "list": [
-      {
-  "id": 26123101,
-  "title": "V4.67 Release Notes",
-  "date": "December 31 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Last update of 2026...?",
-  "updates": [
-    [
-      "New map: Board Games (Chess, Checkers, Snakes and Ladders)",
-      "good",
-      "Tic tac toe, connect four, and more will be added in future updates."
-    ],
-    [
-      "Removes chat spam detection.",
-      "good",
-      "Might re-add if things go south"
-    ],
-      [
-      "Adds a 'Looking for RP' status.",
-      "good",
-      ""
-    ],
-      [
-      "Adds an exaggerated movement style.",
-      "good",
-      ""
-    ],
-      [
-      "Adds speed and flip customization to moods.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes nametag not saving for some players.",
-      "good",
-      ""
-    ],
-      [
-      "Small GUI/menu polishes.",
-      "good",
-      ""
-    ],
-     [
-      "You can now morph when sitting/walking if you're already morphed. if not, the cooldown won't apply so you don't have to wait.",
-      "good",
-      ""
-    ]
-  ]
-},
     {
-  "id": 26122501,
-  "title": "V4.66a Release Notes",
-  "date": "December 25 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Patches/fixes",
-  "updates": [
-    [
-      "Fixes water at the beach map",
-      "good",
-      ""
-    ],
-    [
-      "Fixes nametags not saving properly",
-      "good",
-      ""
-    ],
-      [
-      "Replaces MFD/EASI with Rayfield/Rotector",
-      "good",
-      "They have a better appeal process."
-    ],
-      [
-      "Dynamic heads (roblox ones) are now replaced with classic faces.",
-      "good",
-      ""
-    ]
-  ]
-},
+      "id": 27010101,
+      "title": "V4.67b Release Notes",
+      "date": "January 1 2027",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "More tweenslop, tiny morphs, and a big UI/feel polish pass.",
+      "updates": [
+        [
+          "Adds orbiting sprites to morphs!",
+          "good",
+          "Includes free and BaCoin presets, 4 orbit styles (Side-Swap, Ring, Halo, Crown), and up to 3 custom decals for supporter!. It syncs to your mood speed."
+        ],
+        [
+          "Adds Funk and Ragdoll styles to the Vibe mood, and renamed Exaggerated motion to Cheeze Slop.",
+          "good",
+          ""
+        ],
+        [
+          "Tiny morphs (under 6 studs) now shrink your hitbox and lower your camera so you can actually fit under gaps.",
+          "good",
+          "Added an Auto Camera Height toggle in Settings if you also want taller morphs to raise your camera."
+        ],
+        [
+          "Adds surprise Lucky Bonus BaCoins.",
+          "good",
+          "Playtime payouts and City parcel recycling now have a chance to give 2x-3x bonus BaCoins."
+        ],
+        [
+          "UI & feel polish across the game.",
+          "good",
+          "Animated button presses, pitch-varied UI & board game sounds, punchier Tag Mode hit popups/sounds, 5-second Undo toast when removing recents or unpinning phases, smoother list loading, and background progress for community set uploads so you don't have to wait on the upload screen.\nAdded a Shop shortcut in Inventory hotbar / guides."
+        ]
+      ]
+    },
     {
-  "id": 26122201,
-  "title": "V4.66 Release Notes",
-  "date": "December 22 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Tag Mode, nametag customization, Baldi's Cornfield map, Phase Bar HUD, custom trails, and library/editor QoL.",
-  "updates": [
-    [
-      "Introducing Tag Mode",
-      "verygood",
-      "It allows you to tag and be tagged by morph particles and toy props, if both players have Tag Mode enabled.\nThe Bubble Shield tool blocks incoming tags, and food props/items can refill your meter.\nWhen your Tag meter reaches 0 (Tagged Out), the flop mood (or flop/tagged state) is activated.\nGood for playful tag and action RPs."
-    ],
-    [
-      "Adds more customization to nametags, such as title card style, stat bars, badges/dividers, and layout order.",
-      "verygood",
-      ""
-    ],
-    [
-      "New map: Baldi's Cornfield",
-      "verygood",
-      ""
-    ],
-    [
-      "Adds a phase bar HUD that lets you add up to 5 saves you can quickly change to.",
-      "verygood",
-      ""
-    ],
-    [
-      "Adds custom trail texture / more trail customization for supporter!.",
-      "good",
-      ""
-    ],
-    [
-      "You can now update your existing community sets, rather than re-uploading each version.",
-      "good",
-      ""
-    ],
-    [
-      "Adds Most Saved/Newest sorts to community morphs.",
-      "good",
-      ""
-    ],
-    [
-      "You can now remove morphs/audios from history/recents.",
-      "good",
-      ""
-    ],
-    [
-      "Adds filters like animated, 4-sided, sounds, effects to saves/recents.",
-      "good",
-      ""
-    ],
-    [
-      "You can now copy image/settings to sides of emote slots instead of just front.",
-      "good",
-      ""
-    ],
-    [
-      "When morphing into a saved, community, or recent/history morph, its nametag auto applies, unless the nametag cooldown is active.",
-      "good",
-      ""
-    ],
-    [
-      "Melee/weapon items have been replaced with toy items, which can be used for tag mode.",
-      "okay",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26121601,
-  "title": "V4.65b Release Notes",
-  "date": "December 17 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "features/fixes",
-  "updates": [
-    [
-      "Adds trail effects to morphs. Presets and custom.",
-      "good",
-      ""
-    ],
-     [
-      "Adds the ability to add multiple image id's to custom particle effects",
-      "good",
-      ""
-    ],
-     [
-      "Fixes 'who can chat' not always showing in the server list.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes some community morphs not being morphable.",
-      "good",
-      ""
-    ],
-     [
-      "Adds an audio pileup option to morph sounds.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes playtime not saving sometimes.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes auto localization/translation of GUIs.",
-      "good",
-      ""
-    ],
-     [
-      "Some user experience improvements (menu and morph button).",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26121502,
-  "title": "V4.65a Release Notes",
-  "date": "December 15 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "small features",
-  "updates": [
-    [
-      "Adds new patterns to emote effects.",
-      "good",
-      "Laser Beam, Sweeping Laser, Sky Strike, "
-    ],
-     [
-      "Adds new presets to emote effects.",
-      "good",
-      "Hyper Laser, Twin Lasers, Orbital Strike"
-    ],
-     [
-      "Fixes issues with drawings not saving properly.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes block feature not working.",
-      "good",
-      ""
-    ],
-     [
-      "You can now browse decals from your public inventory in the image library.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26121501,
-  "title": "V4.65 Release Notes",
-  "date": "December 15 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "some fixes and a new thing",
-  "updates": [
-    [
-      "Adds a server list GUI. It also lets you create/join private rooms with codes.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes an issue where <1h playtime restrictions would apply despite having more than 1h playtime.",
-      "good",
-      ""
-    ],
-     [
-      "Adds a 1 minute cooldown to remaining commands that broadcast editable text",
-      "kindabad",
-      ""
-    ],
-      [
-      "pm command no longer supports replying",
-      "kindabad",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26121301,
-  "title": "V4.64e Release Notes",
-  "date": "December 13 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "very unfortunate",
-  "updates": [
-    [
-      "Due to roblox's policies/requirements, we had to add a 1 minute cooldown to text signs, rp names, message commands, etc.",
-      "bad",
-      "In exchange for that, we'll be adding more items and ways to express in future updates. while staying compliant within these awful requirements"
-    ],
-     [
-      "The draw tool has been moved to a separate 16+ place",
-      "bad",
-      "Roblox changed their policies/requirements for that as well. cmon man..... roblox why you doing this :("
-    ],
-     [
-      "Adds anti alias (smooth brush) to draw tool",
-      "good",
-      ""
-    ],
-      [
-      "Adds a Windows 98 theme to adonis admin",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26120902,
-  "title": "V4.64d Release Notes",
-  "date": "December 9 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Improvements/polishes and new stuff",
-  "updates": [
-    [
-      "Morph GUI Improvements",
-      "verygood",
-      "You can now import your spritesheet frames to the draw tool.<br />Draw tool - inserting decal/image as frame has been made easier<br />Added a guide for animating, and updated the help page."
-    ],
-     [
-      "Adds particle motion (for motion/emote effects), option to move while emoting, and option to return to idle when emote done.",
-      "good",
-      ""
-    ],
-     [
-      "Adds left/right sides to emotes",
-      "good",
-      ""
-    ],
-      [
-      "Fixes particles disappearing on join/rejoin.",
-      "good",
-      ""
-    ],
-    [
-      "Some performance improvements",
-      "good",
-      "Animated morph rendering, noticeable improvements on low-end devices. Morphing may take little bit (1-2s) longer."
-    ]
-  ]
-},
-      {
-  "id": 26120901,
-  "title": "V4.64c Release Notes",
-  "date": "December 9 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Improvements/polishes",
-  "updates": [
-    [
-      "Improves GUIs/UX, mainly the morph, draw, and animator gui.",
-      "good",
-      "Less clunky on mobile. If this made it harder, then i apologise"
-    ],
-     [
-      "Adds layers for the draw/image editor tool.",
-      "good",
-      ""
-    ],
-     [
-      "Adds left/right sides to emotes",
-      "good",
-      ""
-    ],
-      [
-      "Adds a rule regarding 'Fandom Mobbing'",
-      "good",
-      "Ganging up on, hunting down, mass-targeting, or telling players to leave or die for wearing SFW fandom morphs (such as Emoji Cat, Sprunki, Furry, or any other fandom), as well as organizing 'anti-[fandom]' raids, is strictly prohibited. I<br />If you believe a morph actually breaks the rules, report it to staff instead of harassing the player yourself."
-    ],
-    [
-      "Fixes an issue where you couldn't hear some boomboxes after unmuting.",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26120602,
-  "title": "V4.64b Release Notes",
-  "date": "December 6 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Fixes/patches",
-  "updates": [
-    [
-      "Adds a vertical offset option for emote effects/projectiles.",
-      "good",
-      ""
-    ],
-     [
-      "Patches/removes the ability to size your morph bigger than what your tier allows via width/height scale.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes audio trim not working for side states.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes :lock::mute:'s not showing on nametags when they should.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes brush sizes in image editor/draw tool.",
-      "good",
-      ""
-    ],
-    [
-      "Updates city expansion dev place (v4.6 to v4.64b) (GUIs like morph and topbar)",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26120601,
-  "title": "V4.64a Release Notes",
-  "date": "December 6 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Some fixes and new stuff",
-  "updates": [
-    [
-      "Adds new emote body motion effects: Rocking, Figure Eight, Heartbeat, Squishy, Zoom.",
-      "verygood",
-      ""
-    ],
-     [
-      "Fixes issues with 4-sided morphs.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes boomboxes not playing after unmuting.",
-      "good",
-      ""
-    ],
-      [
-      "Performance/FPS improvements.",
-      "good",
-      ""
-    ]
-  ]
-},
-   {
-  "id": 26120101,
-  "title": "V4.64 Release Notes",
-  "date": "December 5 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "More peak updates",
-  "updates": [
-    [
-      "Introducing Morph Effects",
-      "verygood",
-      "You can now add aura/particles/projectiles, and movement effects to your morphs/emotes.<br />Some effects/presets cost BaCoins, custom ones require supporter!.<br />And there's a moods button (at the hotbar) that works for all morphs."
-    ],
-     [
-      "Adds overhead status (AFK, Editing Morph, In Market) and selectable ones (IC, OOC, RP)",
-      "good",
-      ""
-    ],
-     [
-      "Adds a height scale option for spritesheets.",
-      "good",
-      ""
-    ],
-      [
-      "Small GUI improvements (morph library)",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26120101,
-  "title": "V4.63a Release Notes",
-  "date": "December 1 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Fixes/QoL.",
-  "updates": [
-    [
-      "Adds category selector to reports.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes 'Load Full Character' option.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes RP Bio issues.",
-      "good",
-      ""
-    ],
-      [
-      "Some performance improvements.",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26112901,
-  "title": "V4.63 Release Notes",
-  "date": "November 29 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Polishes, patches, and some new things.",
-  "updates": [
-    [
-      "Introducing the Image/Sprite Editor",
-      "verygood",
-      "You can now draw and animate images from the Draw tab in the morph GUI.<br />It has these tools: draw, fill, erase, shape, stamp decals, and draw/add frames, and background eraser."
-    ],
-    [
-      "M- Fixes issues with morph sounds.",
-      "good",
-      ""
-    ],
-     [
-      "Copying is now disabled by default.",
-      "good",
-      ""
-    ],
-     [
-      "Evens out the loudness of boomboxes/morphs.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes audio browser and searching on console.",
-      "good",
-      ""
-    ],
-   [
-      "Fixes scrolling, dropdowns, and color picker.",
-      "good",
-      ""
-    ],
-   [
-      "Updates the help page.",
-      "good",
-      ""
-    ],
-   [
-      ";draw command now lets you upload and save the image.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26112501,
-  "title": "V4.62c Release Notes",
-  "date": "November 25 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Polishes and patches.",
-  "updates": [
-    [
-      "Fixes an issue where 1-sided morphs with walk animation with only the front surface would sometimes show idle.",
-      "good",
-      ""
-    ],
-    [
-      "Made the morph gui less clunky.",
-      "good",
-      "There's also a quick morph button when selecting decals/sets from the library."
-    ],
-     [
-      "Fixes issue where some people could copy your morphs despite copying being disabled.",
-      "good",
-      ""
-    ],
-     [
-      "Some performance improvements.",
-      "good",
-      ""
-    ],
-      [
-      "Makes the lighting simpler in CW, Baldi, and Sprunki maps.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26112101,
-  "title": "V4.62b Release Notes",
-  "date": "November 21 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "bug fix",
-  "updates": [
-    [
-      "Fixes morph saves and nametags. Readds back color/transparency.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes bio character limit for supporters",
-      "good",
-      ""
-    ],
-     [
-      "Some GUI fixes",
-      "good",
-      ""
-    ],
-     [
-      "Fixes prop buying",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26112002,
-  "title": "V4.62a Release Notes",
-  "date": "November 20 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "bug fix",
-  "updates": [
-    [
-      "Fixes morph issues: size, sprite loop, etc",
-      "good",
-      ""
-    ],
-    [
-      "Fixes RP Name/Bio character limit for supporters",
-      "good",
-      ""
-    ]
-  ]
-},
+      "id": 26123102,
+      "title": "V4.67a Release Notes",
+      "date": "December 31 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Adds instructions and freeplay/rules toggle for board games.",
+          "good",
+          "Now you can play a legit chess match without griefing."
+        ],
+        [
+          "Limited some commands due to misuse: bighead/smallhead size limits, dog command no longer allows you to seat players.",
+          "good",
+          ""
+        ],
+        [
+          "Done some optimizations to the city map.",
+          "good",
+          ""
+        ]
+      ]
+    },
     {
-  "id": 26112001,
-  "title": "V4.62 Release Notes",
-  "date": "November 20 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "tldr: 4-sided morphs",
-  "updates": [
-    [
-      "Morph GUI redesign + new features",
-      "verygood",
-      "New layout, to make things easier,<br />4-sided/directional morphs (front back left right. depending on where you look), Only for 1-sided / 'face camera'<br />Can trim and delay sounds,<br />Can change width scale and frame zoom of spritesheets<br />Browse audios easier,<br />Easily copy image/settings from one emote/surface to another,"
-    ],
-    [
-      "Coming soon: candy hunt, The Skeld map, ask to copy morph",
-      "good",
-      ""
-    ]
-  ]
-},
-       {
-  "id": 26092101,
-  "title": "V4.61c Release Notes",
-  "date": "November 11 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Patches, fixes, & other small stuff for now, while i work on the bigger stuff",
-  "updates": [
-    [
-      "Improves/redesigns GUIs: Topbar, playerlist, hotbar, market, boombox, and stats GUI.",
-      "good",
-      ""
-    ],
-    [
-      "Adds settings: Time of day, show map location, and GUI scale (currently works for morph/market)",
-      "good",
-      ""
-    ],
-    [
-      "Adds background music and city ambience",
-      "good",
-      "Lobby, Market, Morph, Maps (e.g. omedy world), Driving<br />If there's a boombox or custom morph sound playing nearby, the BGM fades out."
-    ],
-    [
-      "Fixes nights being dark.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes morph search for console.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes decal/audio search errors.",
-      "good",
-      "was caused by a roblox bug"
-    ]
-  ]
-},
-     {
-  "id": 26092101,
-  "title": "V4.61 Release Notes",
-  "date": "October 1 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "",
-  "updates": [
-    [
-      "Console/gamepad support!",
-      "good",
-      "You can now play TMP on your gamepad or console."
-    ],
-    [
-      "Moved spoiler and copy toggles to below the morph buttons in the morph gui.",
-      "good",
-      ""
-    ],
-    [
-      "Adds a help/guide page to the morph gui.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes supporter perk issues (attempt).",
-      "good",
-      ""
-    ],
-     [
-      "Fixes walk/run morph states not being visible to other players.",
-      "good",
-      ""
-    ],
-     [
-      "Tutorial fixes/changes.",
-      "good",
-      ""
-    ],
-     [
-      "Small gui polishes.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26092101,
-  "title": "V4.6b Release Notes",
-  "date": "September 21 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "",
-  "updates": [
-    [
-      "Fixes community morph results not refreshing (attempt)",
-      "good",
-      ""
-    ],
-    [
-      "Implemented walking/running sounds (also for morphs)",
-      "good",
-      ""
-    ],
-    [
-      "Fixes issue where new users couldn't use some community morphs.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes a server memory leak on long-uptime servers, leading to crash/disconnect",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26091702,
-  "title": "V4.6a Release Notes",
-  "date": "Hotfix September 17 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "",
-  "updates": [
-    [
-      "Lowered membership requirement for uploading community morphs (supporter+ to supporterM)",
-      "good",
-      "The requirements might be lowered again if barely anyone uploads"
-    ],
-    [
-      "Fixes community morph preview and new sets not appearing",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26091701,
-  "title": "V4.6 Release Notes",
-  "date": "September 17 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "A couple good features. big or not...",
-  "updates": [
-    [
-      "Introducing Community Morphs",
-      "verygood",
-      "Browse and equip morph sets created by other players.<br />Uploading requires Supporter+ and at least 15 hours of playtime.<br />All submissions are reviewed by staff before appearing publicly."
-    ],
-    [
-      "You can now mute specific players' radios/morph sounds.",
-      "good",
-      "Friend button was replaced with Mute in Playerlist."
-    ]
-  ]
-},
-      {
-  "id": 26090901,
-  "title": "V4.59d Release Notes",
-  "date": "September 9 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "",
-  "updates": [
-    [
-      "Points have been renamed to BaCoins",
-      "good",
-      ""
-    ],
-    [
-      "Fixes userid on bottom left showing player count",
-      "good",
-      ""
-    ],
-      [
-      "Fixes ;r15 command for supporterM and +",
-      "good",
-      ""
-    ],
-    [
-      "Fixes custom ui fonts",
-      "good",
-      ""
-    ],
+      "id": 26123101,
+      "title": "V4.67 Release Notes",
+      "date": "December 31 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Last update of 2026...?",
+      "updates": [
         [
-      "Fixes boombox placeholder audio icons",
-      "good",
-      ""
-    ],
-     [
-      "Updated freecam command (roblox's freecam update - more features)",
-      "good",
-      ""
-    ],
-     [
-      "Vehicle controls are improved on console and pc (below were changed/added)",
-      "good",
-      "left/right dpad: turn signals<br />up dpad/L key: headlights<br />down d-pad: hazards<br />L1/R1 for upshift/downshift<br />X/square for handbrake<br />Y/triangle for auto/semi/manual modes"
-    ]
-  ]
-},
-         {
-  "id": 26090601,
-  "title": "V4.59c Release Notes",
-  "date": "September 6 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Hotfix",
-  "updates": [
-    [
-      "Fixes not being able to scroll all the way down in morph gui (middle)",
-      "good",
-      ""
-    ],
-    [
-      "Fixes favorites/recent audios disappearing",
-      "good",
-      ""
-    ],
-      [
-      ";r15 command for supporterM and +",
-      "good",
-      ""
-    ],
-    [
-      "Slightly redesigns bottom-left fps/points gui",
-      "good",
-      ""
-    ],
+          "New map: Board Games (Chess, Checkers, Snakes and Ladders)",
+          "good",
+          "Tic tac toe, connect four, and more will be added in future updates."
+        ],
         [
-      "Fixes morph state sound/emote bugs",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26090501,
-  "title": "V4.59b Release Notes",
-  "date": "September 5 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Improvements and polishes.",
-  "updates": [
-    [
-      "Fixes id box in boombox gui.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes copyable (read-only) text on buttons (playerlist, boombox gui).",
-      "good",
-      ""
-    ],
-      [
-      "GUI Improvements.",
-      "good",
-      "Sliders, switches, and other components were redesigned/polished."
-    ],
-    [
-      "Improves tutorial.",
-      "good",
-      ""
-    ],
+          "Removes chat spam detection.",
+          "good",
+          "Might re-add if things go south"
+        ],
         [
-      "Donate board: fixes leaderboard not showing new donators after June",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26090101,
-  "title": "V4.59a Release Notes",
-  "date": "September 1 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Some patches/improvements.",
-  "updates": [
-    [
-      "Morph GUI is now a draggable window on PC/big screens.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes lobby season decorations.",
-      "good",
-      ""
-    ],
-      [
-      "Item tool tips now show properly.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes map lighting.",
-      "good",
-      ""
-    ],
+          "Adds a 'Looking for RP' status.",
+          "good",
+          ""
+        ],
         [
-      "Improves tutorial a little bit.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26082801,
-  "title": "V4.59 Release Notes",
-  "date": "August 28 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "New maps and more!",
-  "updates": [
-    [
-      "New maps.",
-      "verygood",
-      "Baldi's Basics (Schoolhouse, Camping) and FNF Week 4.<br />Voxel World map was postponed - receiving final polishes/fixes."
-    ],
-    [
-      "Fixed vehicles gui and slippery morphs",
-      "good",
-      ""
-    ],
-      [
-      "Fixes points multiplier for supporters.",
-      "good",
-      "You can get a 3k points compensation by redeeming the code 'supporter'."
-    ],
+          "Adds an exaggerated movement style.",
+          "good",
+          ""
+        ],
         [
-      "GUI Improvements (spritesheet gui made a bit easier, button clicks)",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26082401,
-  "title": "V4.58f Release Notes",
-  "date": "August 24 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "yet another fixes and patches.",
-  "updates": [
-    [
-      "Fixed maps not loading properly.",
-      "good",
-      "Roblox's mesh streaming is broken, still not fixed to this day."
-    ],
-    [
-      "Default decal results are now based on top searches instead of random toolbox decals.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes points not saving in some cases",
-      "good",
-      "Only affected spent and survey points if you left the game before doing other things with/earned points."
-    ],
+          "Adds speed and flip customization to moods.",
+          "good",
+          ""
+        ],
         [
-      "If not enough points to buy item, it will prompt a purchase of points.",
-      "good",
-      ""
-    ],
-     [
-      "Buying supporter from in-game no longer require rejoining. (in most cases at least)",
-      "good",
-      ""
-    ],
-     [
-      "You can now get 200 points by joining the 'Baconify Games' group.",
-      "good",
-      ""
-    ],
-     [
-      "Tutorial will no longer show on each join if skipped.",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26082301,
-  "title": "V4.58e Release Notes",
-  "date": "August 23 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "yet another fixes and patches.",
-  "updates": [
-    [
-      "Fixes tutorial not showing up for new players.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes survey not working.",
-      "good",
-      ""
-    ],
-      [
-      "RP Announcement changes (forgot to mention):",
-      "good",
-      "playtime requirement: 1h > 15h<br />global cooldown: 5m > 20m<br />player cooldown: 20m > 50m"
-    ],
+          "Fixes nametag not saving for some players.",
+          "good",
+          ""
+        ],
         [
-      "Fixes buying console prop in market.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26082101,
-  "title": "V4.58d Release Notes",
-  "date": "August 21 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "yet another fixes and patches.",
-  "updates": [
-    [
-      "Fixes freecam command",
-      "good",
-      ""
-    ],
-    [
-      "Possibly fixes maps and market prompts",
-      "good",
-      ""
-    ],
-      [
-      "Fixes land state for animated morphs.",
-      "good",
-      ""
-    ],
+          "Small GUI/menu polishes.",
+          "good",
+          ""
+        ],
         [
-      "Regarding stuff not loading/lowquality/decimated for some players",
-      "good",
-      "It's a roblox bug. it will be fixed in a few days. try updating your roblox app."
-    ],
-     [
-      "Improves tutorial.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26081401,
-  "title": "V4.58c Release Notes",
-  "date": "August 14 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Fixes and patches.",
-  "updates": [
-    [
-      "Fixes morph issues",
-      "good",
-      "Custom sounds, missing states/sounds when morphing for the first time/right after respawn, etc."
-    ],
-    [
-      "Possibly fixes unable to walk in some cases.",
-      "good",
-      "if still happens, let us know"
-    ],
-      [
-      "Rules and epilepsy/photosensitivity warning now show while the game loads in the background.",
-      "good",
-      "> More convenient."
-    ],
-     [
-      "Bloxilicious gum: bubble now removes on respawn",
-      "good",
-      ""
-    ],
-    [
-      "Fixes clear command and freecam",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26081101,
-  "title": "V4.58b Release Notes",
-  "date": "August 11 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Fixes and patches.",
-  "updates": [
-    [
-      "You can now check out the progress of the city map expansion in lobby > more games.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes morph issues (e.g. sounds).",
-      "good",
-      "Not entirely sure, but if they still don't work properly, let us know"
-    ],
-      [
-      "Fixes realistic lighting applying to maps where it shouldn't.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes more games board on mobile.",
-      "good",
-      ""
-    ],
-         [
-      "Fixes excessively bright objects and night being too dark.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes car not working: Adira RS7 Liftback",
-      "good",
-      ""
-    ],
-     [
-      "supporterM can now use freecam command",
-      "good",
-      ""
-    ]
-  ]
-},
-       {
-  "id": 26071001,
-  "title": "V4.58a Release Notes",
-  "date": "August 8 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Fixes and patches.",
-  "updates": [
-    [
-      "Overhauled lighting (lobby and city)",
-      "good",
-      "Looks better."
-    ],
-    [
-      "Fixes playtime counter in menu and rp announcement button not showing.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes disabled options not applying, e.g. restricted messages still showing despite disabled.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes user reports not sending.",
-      "good",
-      "Infrastructure fixes were done on our end."
-    ],
-         [
-      "Simplifies rules.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes 'Outside' waypoint for CW City.",
-      "good",
-      ""
-    ],
-     [
-      "Tools no longer anchor when AFKing.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes vehicle not spawning: Adira RS7 Liftback.",
-      "good",
-      ""
-    ],
-     [
-      "Mecredenz-Brens Urbano: Fixes jump button not appearing on mobile.",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26071001,
-  "title": "V4.58 Release Notes",
-  "date": "August 6 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Polishes, optimizations, and rolling out gamepad support",
-  "updates": [
-    [
-      "Partial gamepad support",
-      "good",
-      "B/circle to close gui's, gui navigation fixes.<br />Console support will arrive in the next few updates as we're testing and polishing things..."
-    ],
-    [
-      "Vehicle GUI now shows a side panel with vehicle details (year, drivetrain, top speed, seats, what devices they're optimized for)",
-      "good",
-      "Top speed is estimated, may not be actual"
-    ],
-      [
-      "Roleplay announcements now have a 20-minute per player cooldown.",
-      "good",
-      "Global cooldown stays at 5 minutes like before.<br />Initial player cooldown (when they joined and have no cooldown) will be 5 minutes."
-    ],
-     [
-      "Fixes nametag mute/lock icons not showing up.",
-      "good",
-      ""
-    ],
-         [
-      "Added an option to disable restricted chat messages.",
-      "good",
-      ""
-    ],
-    [
-      "Possibly fixes the chat window being small.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes Comedy World morphs.",
-      "good",
-      ""
-    ],
-     [
-      "Morph GUI icon has been changed so it's more easy to find for new/unfamiliar players.",
-      "good",
-      ""
-    ],
-     [
-      "Performance improvements.",
-      "good",
-      ""
-    ],
-     [
-      "Improves roads in the city map. (guardrails in forest, fixed textures/markings)",
-      "good",
-      ""
-    ],
-     [
-      "Fixes tutorial highlighting.",
-      "good",
-      ""
-    ]
-  ]
-},
-        {
-  "id": 26071001,
-  "title": "V4.57b Release Notes",
-  "date": "July 14 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Stability and performance fixes. ",
-  "updates": [
-    [
-      "Fixes disabled options (like copying) not saving.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes chat status.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes notifications not disappearing.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes map teleports.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes playtime counter and rp announcement button.",
-      "good",
-      ""
-    ],
-     [
-      "Fixes materials disabling (low-end/entry-level device detection)",
-      "good",
-      ""
-    ],
-     [
-      "On lower-end devices, morphs will render at lower-resolution to prevent crashes/lag.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
-  "id": 26071001,
-  "title": "V4.57a Release Notes",
-  "date": "July 10 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Stability and performance fixes. And happy 18th birthday to Bacon King! 🎉",
-  "updates": [
-    [
-      "Fixes copying (visually) re-enabling when changing morphs.",
-      "good",
-      ""
-    ],
-    [
-      "Improves performance and fixes memory leaks.",
-      "good",
-      ""
-    ],
-      [
-      "Improves engine/exhaust sounds for Bugger Werona",
-      "good",
-      ""
-    ],
-    [
-      "What to expect in V4.58: 2-4 new vehicles (2 of them are BNS Arc-M3 and Citron Micro)",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26070201,
-  "title": "V4.57 Release Notes",
-  "date": "July 7 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Stability patches + new features",
-  "updates": [
-    [
-      "Introducing the roleplay announcement system.",
-      "good",
-      "You can announce roleplays to the entire server. map, area, activity type, and theme.\nWhen receiving the announcement, you can set the waypoint (to the position of the map area) and it will teleport you to the map.\nIt has a 5-minute global cooldown and requires 3 hours of playtime (OR supporter+) to use."
-    ],
-    [
-      "Fixes loud boomboxes.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes city map teleporters.",
-      "good",
-      ""
-    ],
-      [
-      "Playerlist now has a search bar.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes morph copying.",
-      "good",
-      ""
-    ],
-      [
-      "Vertical offset can no longer be set to negative values.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes morphs not working (hopefully)",
-      "good",
-      ""
-    ],
-      [
-      "Fixes morph orientation unit.",
-      "good",
-      ""
-    ],
-      [
-      "Allow Copying is now a standalone option and won't be changed when switching morphs.",
-      "good",
-      ""
-    ],
-      [
-      "Done some changes to prevent safety shutdowns triggered by morphs.",
-      "good",
-      ""
-    ]
-  ]
-},
-      {
-  "id": 26070201,
-  "title": "V4.56a Release Notes",
-  "date": "July 2 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "",
-  "updates": [
-    [
-      "Fixes overhead nametags and boombox info",
-      "good",
-      ""
-    ],
-    [
-      "For new players under 1h playtime, self-made decals are restricted to prevent trolls.",
-      "okay",
-      "It may slightly frustrate them, but as we mentioned, it's to prevent trolls and inappropriate images."
-    ],
-    [
-      "Fixes market GUI (both props and supporter page visible on first open)",
-      "good",
-      ""
-    ],
-    [
-      "Fixes rules gui markdown/text.",
-      "good",
-      ""
-    ],
-      [
-      "Fixes tutorial on small screens.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes cars: CLS55 (handling), BNS Arc-M5 F90 (car gets flung/vanishes on spawn)",
-      "good",
-      ""
-    ]
-  ]
-},
+          "You can now morph when sitting/walking if you're already morphed. if not, the cooldown won't apply so you don't have to wait.",
+          "good",
+          ""
+        ]
+      ]
+    },
     {
-  "id": 26070101,
-  "title": "V4.56 Release Notes",
-  "date": "July 1 2026",
-  "imageBanner": "rbxassetid://16486648968",
-  "bannerColor": "#ffffff",
-  "description": "Performance improvements, stability, and expanding customization limits.",
-  "updates": [
-    [
-      "Possibly fixes map glitching and not being able to move.",
-      "good",
-      ""
-    ],
-    [
-      "Emote slots increased.",
-      "verygood",
-      "No membership: 2 → 4\nSupporter!: 4 → 8\nSupporter+: 6 → 12"
-    ],
-    [
-      "Morph size limits increased.",
-      "verygood",
-      "No membership: 9 → 10 studs\nSupporter!: 15 → 20 studs\nSupporter+: 25 → 30 studs\nSupporter★: 40 studs"
-    ],
-    [
-      "Fixes avatar spinning in certain scenarios.",
-      "good",
-      ""
-    ],
-    [
-      "TMP is now R6-only for improved performance.",
-      "good",
-      "This change may be reverted based on feedback."
-    ],
-    [
-      "Item and emote hotbar is now scrollable and is no longer limited to 6 or 10 items.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes the map disappearing when exiting vehicles.",
-      "good",
-      ""
-    ],
-    [
-      "Fixes vehicles: Shok EV3 and Perquen 900 GT.",
-      "good",
-      ""
-    ],
-     [
-      "Reduces lag for certain vehicles (suspension system was simplified)",
-      "good",
-      ""
-    ],
-    [
-      "Fixes chat bubble position/covered by morphs,nametag size, and nametag cutoff",
-      "good",
-      ""
-    ],
-    [
-      "Performance improvements, including reduced GUI lag when opening and closing interfaces.",
-      "good",
-      ""
-    ]
-  ]
-},
-     {
+      "id": 26122501,
+      "title": "V4.66a Release Notes",
+      "date": "December 25 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Patches/fixes",
+      "updates": [
+        [
+          "Fixes water at the beach map",
+          "good",
+          ""
+        ],
+        [
+          "Fixes nametags not saving properly",
+          "good",
+          ""
+        ],
+        [
+          "Replaces MFD/EASI with Rayfield/Rotector",
+          "good",
+          "They have a better appeal process."
+        ],
+        [
+          "Dynamic heads (roblox ones) are now replaced with classic faces.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26122201,
+      "title": "V4.66 Release Notes",
+      "date": "December 22 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Tag Mode, nametag customization, Baldi's Cornfield map, Phase Bar HUD, custom trails, and library/editor QoL.",
+      "updates": [
+        [
+          "Introducing Tag Mode",
+          "verygood",
+          "It allows you to tag and be tagged by morph particles and toy props, if both players have Tag Mode enabled.\nThe Bubble Shield tool blocks incoming tags, and food props/items can refill your meter.\nWhen your Tag meter reaches 0 (Tagged Out), the flop mood (or flop/tagged state) is activated.\nGood for playful tag and action RPs."
+        ],
+        [
+          "Adds more customization to nametags, such as title card style, stat bars, badges/dividers, and layout order.",
+          "verygood",
+          ""
+        ],
+        [
+          "New map: Baldi's Cornfield",
+          "verygood",
+          ""
+        ],
+        [
+          "Adds a phase bar HUD that lets you add up to 5 saves you can quickly change to.",
+          "verygood",
+          ""
+        ],
+        [
+          "Adds custom trail texture / more trail customization for supporter!.",
+          "good",
+          ""
+        ],
+        [
+          "You can now update your existing community sets, rather than re-uploading each version.",
+          "good",
+          ""
+        ],
+        [
+          "Adds Most Saved/Newest sorts to community morphs.",
+          "good",
+          ""
+        ],
+        [
+          "You can now remove morphs/audios from history/recents.",
+          "good",
+          ""
+        ],
+        [
+          "Adds filters like animated, 4-sided, sounds, effects to saves/recents.",
+          "good",
+          ""
+        ],
+        [
+          "You can now copy image/settings to sides of emote slots instead of just front.",
+          "good",
+          ""
+        ],
+        [
+          "When morphing into a saved, community, or recent/history morph, its nametag auto applies, unless the nametag cooldown is active.",
+          "good",
+          ""
+        ],
+        [
+          "Melee/weapon items have been replaced with toy items, which can be used for tag mode.",
+          "okay",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26121601,
+      "title": "V4.65b Release Notes",
+      "date": "December 17 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "features/fixes",
+      "updates": [
+        [
+          "Adds trail effects to morphs. Presets and custom.",
+          "good",
+          ""
+        ],
+        [
+          "Adds the ability to add multiple image id's to custom particle effects",
+          "good",
+          ""
+        ],
+        [
+          "Fixes 'who can chat' not always showing in the server list.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes some community morphs not being morphable.",
+          "good",
+          ""
+        ],
+        [
+          "Adds an audio pileup option to morph sounds.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes playtime not saving sometimes.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes auto localization/translation of GUIs.",
+          "good",
+          ""
+        ],
+        [
+          "Some user experience improvements (menu and morph button).",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26121502,
+      "title": "V4.65a Release Notes",
+      "date": "December 15 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "small features",
+      "updates": [
+        [
+          "Adds new patterns to emote effects.",
+          "good",
+          "Laser Beam, Sweeping Laser, Sky Strike, "
+        ],
+        [
+          "Adds new presets to emote effects.",
+          "good",
+          "Hyper Laser, Twin Lasers, Orbital Strike"
+        ],
+        [
+          "Fixes issues with drawings not saving properly.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes block feature not working.",
+          "good",
+          ""
+        ],
+        [
+          "You can now browse decals from your public inventory in the image library.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26121501,
+      "title": "V4.65 Release Notes",
+      "date": "December 15 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "some fixes and a new thing",
+      "updates": [
+        [
+          "Adds a server list GUI. It also lets you create/join private rooms with codes.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes an issue where <1h playtime restrictions would apply despite having more than 1h playtime.",
+          "good",
+          ""
+        ],
+        [
+          "Adds a 1 minute cooldown to remaining commands that broadcast editable text",
+          "kindabad",
+          ""
+        ],
+        [
+          "pm command no longer supports replying",
+          "kindabad",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26121301,
+      "title": "V4.64e Release Notes",
+      "date": "December 13 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "very unfortunate",
+      "updates": [
+        [
+          "Due to roblox's policies/requirements, we had to add a 1 minute cooldown to text signs, rp names, message commands, etc.",
+          "bad",
+          "In exchange for that, we'll be adding more items and ways to express in future updates. while staying compliant within these awful requirements"
+        ],
+        [
+          "The draw tool has been moved to a separate 16+ place",
+          "bad",
+          "Roblox changed their policies/requirements for that as well. cmon man..... roblox why you doing this :("
+        ],
+        [
+          "Adds anti alias (smooth brush) to draw tool",
+          "good",
+          ""
+        ],
+        [
+          "Adds a Windows 98 theme to adonis admin",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26120902,
+      "title": "V4.64d Release Notes",
+      "date": "December 9 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Improvements/polishes and new stuff",
+      "updates": [
+        [
+          "Morph GUI Improvements",
+          "verygood",
+          "You can now import your spritesheet frames to the draw tool.<br />Draw tool - inserting decal/image as frame has been made easier<br />Added a guide for animating, and updated the help page."
+        ],
+        [
+          "Adds particle motion (for motion/emote effects), option to move while emoting, and option to return to idle when emote done.",
+          "good",
+          ""
+        ],
+        [
+          "Adds left/right sides to emotes",
+          "good",
+          ""
+        ],
+        [
+          "Fixes particles disappearing on join/rejoin.",
+          "good",
+          ""
+        ],
+        [
+          "Some performance improvements",
+          "good",
+          "Animated morph rendering, noticeable improvements on low-end devices. Morphing may take little bit (1-2s) longer."
+        ]
+      ]
+    },
+    {
+      "id": 26120901,
+      "title": "V4.64c Release Notes",
+      "date": "December 9 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Improvements/polishes",
+      "updates": [
+        [
+          "Improves GUIs/UX, mainly the morph, draw, and animator gui.",
+          "good",
+          "Less clunky on mobile. If this made it harder, then i apologise"
+        ],
+        [
+          "Adds layers for the draw/image editor tool.",
+          "good",
+          ""
+        ],
+        [
+          "Adds left/right sides to emotes",
+          "good",
+          ""
+        ],
+        [
+          "Adds a rule regarding 'Fandom Mobbing'",
+          "good",
+          "Ganging up on, hunting down, mass-targeting, or telling players to leave or die for wearing SFW fandom morphs (such as Emoji Cat, Sprunki, Furry, or any other fandom), as well as organizing 'anti-[fandom]' raids, is strictly prohibited. I<br />If you believe a morph actually breaks the rules, report it to staff instead of harassing the player yourself."
+        ],
+        [
+          "Fixes an issue where you couldn't hear some boomboxes after unmuting.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26120602,
+      "title": "V4.64b Release Notes",
+      "date": "December 6 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Fixes/patches",
+      "updates": [
+        [
+          "Adds a vertical offset option for emote effects/projectiles.",
+          "good",
+          ""
+        ],
+        [
+          "Patches/removes the ability to size your morph bigger than what your tier allows via width/height scale.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes audio trim not working for side states.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes :lock::mute:'s not showing on nametags when they should.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes brush sizes in image editor/draw tool.",
+          "good",
+          ""
+        ],
+        [
+          "Updates city expansion dev place (v4.6 to v4.64b) (GUIs like morph and topbar)",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26120601,
+      "title": "V4.64a Release Notes",
+      "date": "December 6 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Some fixes and new stuff",
+      "updates": [
+        [
+          "Adds new emote body motion effects: Rocking, Figure Eight, Heartbeat, Squishy, Zoom.",
+          "verygood",
+          ""
+        ],
+        [
+          "Fixes issues with 4-sided morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes boomboxes not playing after unmuting.",
+          "good",
+          ""
+        ],
+        [
+          "Performance/FPS improvements.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26120101,
+      "title": "V4.64 Release Notes",
+      "date": "December 5 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "More peak updates",
+      "updates": [
+        [
+          "Introducing Morph Effects",
+          "verygood",
+          "You can now add aura/particles/projectiles, and movement effects to your morphs/emotes.<br />Some effects/presets cost BaCoins, custom ones require supporter!.<br />And there's a moods button (at the hotbar) that works for all morphs."
+        ],
+        [
+          "Adds overhead status (AFK, Editing Morph, In Market) and selectable ones (IC, OOC, RP)",
+          "good",
+          ""
+        ],
+        [
+          "Adds a height scale option for spritesheets.",
+          "good",
+          ""
+        ],
+        [
+          "Small GUI improvements (morph library)",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26120101,
+      "title": "V4.63a Release Notes",
+      "date": "December 1 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Fixes/QoL.",
+      "updates": [
+        [
+          "Adds category selector to reports.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes 'Load Full Character' option.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes RP Bio issues.",
+          "good",
+          ""
+        ],
+        [
+          "Some performance improvements.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26112901,
+      "title": "V4.63 Release Notes",
+      "date": "November 29 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Polishes, patches, and some new things.",
+      "updates": [
+        [
+          "Introducing the Image/Sprite Editor",
+          "verygood",
+          "You can now draw and animate images from the Draw tab in the morph GUI.<br />It has these tools: draw, fill, erase, shape, stamp decals, and draw/add frames, and background eraser."
+        ],
+        [
+          "M- Fixes issues with morph sounds.",
+          "good",
+          ""
+        ],
+        [
+          "Copying is now disabled by default.",
+          "good",
+          ""
+        ],
+        [
+          "Evens out the loudness of boomboxes/morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes audio browser and searching on console.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes scrolling, dropdowns, and color picker.",
+          "good",
+          ""
+        ],
+        [
+          "Updates the help page.",
+          "good",
+          ""
+        ],
+        [
+          ";draw command now lets you upload and save the image.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26112501,
+      "title": "V4.62c Release Notes",
+      "date": "November 25 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Polishes and patches.",
+      "updates": [
+        [
+          "Fixes an issue where 1-sided morphs with walk animation with only the front surface would sometimes show idle.",
+          "good",
+          ""
+        ],
+        [
+          "Made the morph gui less clunky.",
+          "good",
+          "There's also a quick morph button when selecting decals/sets from the library."
+        ],
+        [
+          "Fixes issue where some people could copy your morphs despite copying being disabled.",
+          "good",
+          ""
+        ],
+        [
+          "Some performance improvements.",
+          "good",
+          ""
+        ],
+        [
+          "Makes the lighting simpler in CW, Baldi, and Sprunki maps.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26112101,
+      "title": "V4.62b Release Notes",
+      "date": "November 21 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "bug fix",
+      "updates": [
+        [
+          "Fixes morph saves and nametags. Readds back color/transparency.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes bio character limit for supporters",
+          "good",
+          ""
+        ],
+        [
+          "Some GUI fixes",
+          "good",
+          ""
+        ],
+        [
+          "Fixes prop buying",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26112002,
+      "title": "V4.62a Release Notes",
+      "date": "November 20 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "bug fix",
+      "updates": [
+        [
+          "Fixes morph issues: size, sprite loop, etc",
+          "good",
+          ""
+        ],
+        [
+          "Fixes RP Name/Bio character limit for supporters",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26112001,
+      "title": "V4.62 Release Notes",
+      "date": "November 20 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "tldr: 4-sided morphs",
+      "updates": [
+        [
+          "Morph GUI redesign + new features",
+          "verygood",
+          "New layout, to make things easier,<br />4-sided/directional morphs (front back left right. depending on where you look), Only for 1-sided / 'face camera'<br />Can trim and delay sounds,<br />Can change width scale and frame zoom of spritesheets<br />Browse audios easier,<br />Easily copy image/settings from one emote/surface to another,"
+        ],
+        [
+          "Coming soon: candy hunt, The Skeld map, ask to copy morph",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26092101,
+      "title": "V4.61c Release Notes",
+      "date": "November 11 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Patches, fixes, & other small stuff for now, while i work on the bigger stuff",
+      "updates": [
+        [
+          "Improves/redesigns GUIs: Topbar, playerlist, hotbar, market, boombox, and stats GUI.",
+          "good",
+          ""
+        ],
+        [
+          "Adds settings: Time of day, show map location, and GUI scale (currently works for morph/market)",
+          "good",
+          ""
+        ],
+        [
+          "Adds background music and city ambience",
+          "good",
+          "Lobby, Market, Morph, Maps (e.g. omedy world), Driving<br />If there's a boombox or custom morph sound playing nearby, the BGM fades out."
+        ],
+        [
+          "Fixes nights being dark.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morph search for console.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes decal/audio search errors.",
+          "good",
+          "was caused by a roblox bug"
+        ]
+      ]
+    },
+    {
+      "id": 26092101,
+      "title": "V4.61 Release Notes",
+      "date": "October 1 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Console/gamepad support!",
+          "good",
+          "You can now play TMP on your gamepad or console."
+        ],
+        [
+          "Moved spoiler and copy toggles to below the morph buttons in the morph gui.",
+          "good",
+          ""
+        ],
+        [
+          "Adds a help/guide page to the morph gui.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes supporter perk issues (attempt).",
+          "good",
+          ""
+        ],
+        [
+          "Fixes walk/run morph states not being visible to other players.",
+          "good",
+          ""
+        ],
+        [
+          "Tutorial fixes/changes.",
+          "good",
+          ""
+        ],
+        [
+          "Small gui polishes.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26092101,
+      "title": "V4.6b Release Notes",
+      "date": "September 21 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Fixes community morph results not refreshing (attempt)",
+          "good",
+          ""
+        ],
+        [
+          "Implemented walking/running sounds (also for morphs)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes issue where new users couldn't use some community morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes a server memory leak on long-uptime servers, leading to crash/disconnect",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26091702,
+      "title": "V4.6a Release Notes",
+      "date": "September 17 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Lowered membership requirement for uploading community morphs (supporter+ to supporterM)",
+          "good",
+          "The requirements might be lowered again if barely anyone uploads"
+        ],
+        [
+          "Fixes community morph preview and new sets not appearing",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26091701,
+      "title": "V4.6 Release Notes",
+      "date": "September 17 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "A couple good features. big or not...",
+      "updates": [
+        [
+          "Introducing Community Morphs",
+          "verygood",
+          "Browse and equip morph sets created by other players.<br />Uploading requires Supporter+ and at least 15 hours of playtime.<br />All submissions are reviewed by staff before appearing publicly."
+        ],
+        [
+          "You can now mute specific players' radios/morph sounds.",
+          "good",
+          "Friend button was replaced with Mute in Playerlist."
+        ]
+      ]
+    },
+    {
+      "id": 26090901,
+      "title": "V4.59d Release Notes",
+      "date": "September 9 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Points have been renamed to BaCoins",
+          "good",
+          ""
+        ],
+        [
+          "Fixes userid on bottom left showing player count",
+          "good",
+          ""
+        ],
+        [
+          "Fixes ;r15 command for supporterM and +",
+          "good",
+          ""
+        ],
+        [
+          "Fixes custom ui fonts",
+          "good",
+          ""
+        ],
+        [
+          "Fixes boombox placeholder audio icons",
+          "good",
+          ""
+        ],
+        [
+          "Updated freecam command (roblox's freecam update - more features)",
+          "good",
+          ""
+        ],
+        [
+          "Vehicle controls are improved on console and pc (below were changed/added)",
+          "good",
+          "left/right dpad: turn signals<br />up dpad/L key: headlights<br />down d-pad: hazards<br />L1/R1 for upshift/downshift<br />X/square for handbrake<br />Y/triangle for auto/semi/manual modes"
+        ]
+      ]
+    },
+    {
+      "id": 26090601,
+      "title": "V4.59c Release Notes",
+      "date": "September 6 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Hotfix",
+      "updates": [
+        [
+          "Fixes not being able to scroll all the way down in morph gui (middle)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes favorites/recent audios disappearing",
+          "good",
+          ""
+        ],
+        [
+          ";r15 command for supporterM and +",
+          "good",
+          ""
+        ],
+        [
+          "Slightly redesigns bottom-left fps/points gui",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morph state sound/emote bugs",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26090501,
+      "title": "V4.59b Release Notes",
+      "date": "September 5 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Improvements and polishes.",
+      "updates": [
+        [
+          "Fixes id box in boombox gui.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes copyable (read-only) text on buttons (playerlist, boombox gui).",
+          "good",
+          ""
+        ],
+        [
+          "GUI Improvements.",
+          "good",
+          "Sliders, switches, and other components were redesigned/polished."
+        ],
+        [
+          "Improves tutorial.",
+          "good",
+          ""
+        ],
+        [
+          "Donate board: fixes leaderboard not showing new donators after June",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26090101,
+      "title": "V4.59a Release Notes",
+      "date": "September 1 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Some patches/improvements.",
+      "updates": [
+        [
+          "Morph GUI is now a draggable window on PC/big screens.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes lobby season decorations.",
+          "good",
+          ""
+        ],
+        [
+          "Item tool tips now show properly.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes map lighting.",
+          "good",
+          ""
+        ],
+        [
+          "Improves tutorial a little bit.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26082801,
+      "title": "V4.59 Release Notes",
+      "date": "August 28 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "New maps and more!",
+      "updates": [
+        [
+          "New maps.",
+          "verygood",
+          "Baldi's Basics (Schoolhouse, Camping) and FNF Week 4.<br />Voxel World map was postponed - receiving final polishes/fixes."
+        ],
+        [
+          "Fixed vehicles gui and slippery morphs",
+          "good",
+          ""
+        ],
+        [
+          "Fixes points multiplier for supporters.",
+          "good",
+          "You can get a 3k points compensation by redeeming the code 'supporter'."
+        ],
+        [
+          "GUI Improvements (spritesheet gui made a bit easier, button clicks)",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26082401,
+      "title": "V4.58f Release Notes",
+      "date": "August 24 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "yet another fixes and patches.",
+      "updates": [
+        [
+          "Fixed maps not loading properly.",
+          "good",
+          "Roblox's mesh streaming is broken, still not fixed to this day."
+        ],
+        [
+          "Default decal results are now based on top searches instead of random toolbox decals.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes points not saving in some cases",
+          "good",
+          "Only affected spent and survey points if you left the game before doing other things with/earned points."
+        ],
+        [
+          "If not enough points to buy item, it will prompt a purchase of points.",
+          "good",
+          ""
+        ],
+        [
+          "Buying supporter from in-game no longer require rejoining. (in most cases at least)",
+          "good",
+          ""
+        ],
+        [
+          "You can now get 200 points by joining the 'Baconify Games' group.",
+          "good",
+          ""
+        ],
+        [
+          "Tutorial will no longer show on each join if skipped.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26082301,
+      "title": "V4.58e Release Notes",
+      "date": "August 23 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "yet another fixes and patches.",
+      "updates": [
+        [
+          "Fixes tutorial not showing up for new players.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes survey not working.",
+          "good",
+          ""
+        ],
+        [
+          "RP Announcement changes (forgot to mention):",
+          "good",
+          "playtime requirement: 1h > 15h<br />global cooldown: 5m > 20m<br />player cooldown: 20m > 50m"
+        ],
+        [
+          "Fixes buying console prop in market.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26082101,
+      "title": "V4.58d Release Notes",
+      "date": "August 21 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "yet another fixes and patches.",
+      "updates": [
+        [
+          "Fixes freecam command",
+          "good",
+          ""
+        ],
+        [
+          "Possibly fixes maps and market prompts",
+          "good",
+          ""
+        ],
+        [
+          "Fixes land state for animated morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Regarding stuff not loading/lowquality/decimated for some players",
+          "good",
+          "It's a roblox bug. it will be fixed in a few days. try updating your roblox app."
+        ],
+        [
+          "Improves tutorial.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26081401,
+      "title": "V4.58c Release Notes",
+      "date": "August 14 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Fixes and patches.",
+      "updates": [
+        [
+          "Fixes morph issues",
+          "good",
+          "Custom sounds, missing states/sounds when morphing for the first time/right after respawn, etc."
+        ],
+        [
+          "Possibly fixes unable to walk in some cases.",
+          "good",
+          "if still happens, let us know"
+        ],
+        [
+          "Rules and epilepsy/photosensitivity warning now show while the game loads in the background.",
+          "good",
+          "> More convenient."
+        ],
+        [
+          "Bloxilicious gum: bubble now removes on respawn",
+          "good",
+          ""
+        ],
+        [
+          "Fixes clear command and freecam",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26081101,
+      "title": "V4.58b Release Notes",
+      "date": "August 11 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Fixes and patches.",
+      "updates": [
+        [
+          "You can now check out the progress of the city map expansion in lobby > more games.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morph issues (e.g. sounds).",
+          "good",
+          "Not entirely sure, but if they still don't work properly, let us know"
+        ],
+        [
+          "Fixes realistic lighting applying to maps where it shouldn't.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes more games board on mobile.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes excessively bright objects and night being too dark.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes car not working: Adira RS7 Liftback",
+          "good",
+          ""
+        ],
+        [
+          "supporterM can now use freecam command",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26071001,
+      "title": "V4.58a Release Notes",
+      "date": "August 8 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Fixes and patches.",
+      "updates": [
+        [
+          "Overhauled lighting (lobby and city)",
+          "good",
+          "Looks better."
+        ],
+        [
+          "Fixes playtime counter in menu and rp announcement button not showing.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes disabled options not applying, e.g. restricted messages still showing despite disabled.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes user reports not sending.",
+          "good",
+          "Infrastructure fixes were done on our end."
+        ],
+        [
+          "Simplifies rules.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes 'Outside' waypoint for CW City.",
+          "good",
+          ""
+        ],
+        [
+          "Tools no longer anchor when AFKing.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes vehicle not spawning: Adira RS7 Liftback.",
+          "good",
+          ""
+        ],
+        [
+          "Mecredenz-Brens Urbano: Fixes jump button not appearing on mobile.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26071001,
+      "title": "V4.58 Release Notes",
+      "date": "August 6 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Polishes, optimizations, and rolling out gamepad support",
+      "updates": [
+        [
+          "Partial gamepad support",
+          "good",
+          "B/circle to close gui's, gui navigation fixes.<br />Console support will arrive in the next few updates as we're testing and polishing things..."
+        ],
+        [
+          "Vehicle GUI now shows a side panel with vehicle details (year, drivetrain, top speed, seats, what devices they're optimized for)",
+          "good",
+          "Top speed is estimated, may not be actual"
+        ],
+        [
+          "Roleplay announcements now have a 20-minute per player cooldown.",
+          "good",
+          "Global cooldown stays at 5 minutes like before.<br />Initial player cooldown (when they joined and have no cooldown) will be 5 minutes."
+        ],
+        [
+          "Fixes nametag mute/lock icons not showing up.",
+          "good",
+          ""
+        ],
+        [
+          "Added an option to disable restricted chat messages.",
+          "good",
+          ""
+        ],
+        [
+          "Possibly fixes the chat window being small.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes Comedy World morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Morph GUI icon has been changed so it's more easy to find for new/unfamiliar players.",
+          "good",
+          ""
+        ],
+        [
+          "Performance improvements.",
+          "good",
+          ""
+        ],
+        [
+          "Improves roads in the city map. (guardrails in forest, fixed textures/markings)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes tutorial highlighting.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26071001,
+      "title": "V4.57b Release Notes",
+      "date": "July 14 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Stability and performance fixes. ",
+      "updates": [
+        [
+          "Fixes disabled options (like copying) not saving.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes chat status.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes notifications not disappearing.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes map teleports.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes playtime counter and rp announcement button.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes materials disabling (low-end/entry-level device detection)",
+          "good",
+          ""
+        ],
+        [
+          "On lower-end devices, morphs will render at lower-resolution to prevent crashes/lag.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26071001,
+      "title": "V4.57a Release Notes",
+      "date": "July 10 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Stability and performance fixes. And happy 18th birthday to Bacon King! 🎉",
+      "updates": [
+        [
+          "Fixes copying (visually) re-enabling when changing morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Improves performance and fixes memory leaks.",
+          "good",
+          ""
+        ],
+        [
+          "Improves engine/exhaust sounds for Bugger Werona",
+          "good",
+          ""
+        ],
+        [
+          "What to expect in V4.58: 2-4 new vehicles (2 of them are BNS Arc-M3 and Citron Micro)",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26070201,
+      "title": "V4.57 Release Notes",
+      "date": "July 7 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Stability patches + new features",
+      "updates": [
+        [
+          "Introducing the roleplay announcement system.",
+          "good",
+          "You can announce roleplays to the entire server. map, area, activity type, and theme.\nWhen receiving the announcement, you can set the waypoint (to the position of the map area) and it will teleport you to the map.\nIt has a 5-minute global cooldown and requires 3 hours of playtime (OR supporter+) to use."
+        ],
+        [
+          "Fixes loud boomboxes.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes city map teleporters.",
+          "good",
+          ""
+        ],
+        [
+          "Playerlist now has a search bar.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morph copying.",
+          "good",
+          ""
+        ],
+        [
+          "Vertical offset can no longer be set to negative values.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morphs not working (hopefully)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes morph orientation unit.",
+          "good",
+          ""
+        ],
+        [
+          "Allow Copying is now a standalone option and won't be changed when switching morphs.",
+          "good",
+          ""
+        ],
+        [
+          "Done some changes to prevent safety shutdowns triggered by morphs.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26070201,
+      "title": "V4.56a Release Notes",
+      "date": "July 2 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "",
+      "updates": [
+        [
+          "Fixes overhead nametags and boombox info",
+          "good",
+          ""
+        ],
+        [
+          "For new players under 1h playtime, self-made decals are restricted to prevent trolls.",
+          "okay",
+          "It may slightly frustrate them, but as we mentioned, it's to prevent trolls and inappropriate images."
+        ],
+        [
+          "Fixes market GUI (both props and supporter page visible on first open)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes rules gui markdown/text.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes tutorial on small screens.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes cars: CLS55 (handling), BNS Arc-M5 F90 (car gets flung/vanishes on spawn)",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 26070101,
+      "title": "V4.56 Release Notes",
+      "date": "July 1 2026",
+      "imageBanner": "rbxassetid://16486648968",
+      "bannerColor": "#ffffff",
+      "description": "Performance improvements, stability, and expanding customization limits.",
+      "updates": [
+        [
+          "Possibly fixes map glitching and not being able to move.",
+          "good",
+          ""
+        ],
+        [
+          "Emote slots increased.",
+          "verygood",
+          "No membership: 2 → 4\nSupporter!: 4 → 8\nSupporter+: 6 → 12"
+        ],
+        [
+          "Morph size limits increased.",
+          "verygood",
+          "No membership: 9 → 10 studs\nSupporter!: 15 → 20 studs\nSupporter+: 25 → 30 studs\nSupporter★: 40 studs"
+        ],
+        [
+          "Fixes avatar spinning in certain scenarios.",
+          "good",
+          ""
+        ],
+        [
+          "TMP is now R6-only for improved performance.",
+          "good",
+          "This change may be reverted based on feedback."
+        ],
+        [
+          "Item and emote hotbar is now scrollable and is no longer limited to 6 or 10 items.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes the map disappearing when exiting vehicles.",
+          "good",
+          ""
+        ],
+        [
+          "Fixes vehicles: Shok EV3 and Perquen 900 GT.",
+          "good",
+          ""
+        ],
+        [
+          "Reduces lag for certain vehicles (suspension system was simplified)",
+          "good",
+          ""
+        ],
+        [
+          "Fixes chat bubble position/covered by morphs,nametag size, and nametag cutoff",
+          "good",
+          ""
+        ],
+        [
+          "Performance improvements, including reduced GUI lag when opening and closing interfaces.",
+          "good",
+          ""
+        ]
+      ]
+    },
+    {
       "id": 26062601,
       "title": "V4.55a Release Notes",
       "date": "June 26 2026",
@@ -1544,34 +1604,34 @@
       "bannerColor": "#ffffff",
       "description": "",
       "updates": [
-            [
+        [
           "Possibly fixes not being to move.",
           "good",
           ""
-         ],
-           [
+        ],
+        [
           "Fixes Courtroom and FNF maps.",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "Some improvements to the city.",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "Fixes play/pause button in the boombox GUI.",
           "good",
           "Promocode: 2026"
-         ],
+        ],
         [
           "Possibly fixes players and map elements flickering and causing lag spikes.",
           "good",
           ""
-         ]
+        ]
       ]
     },
-      {
+    {
       "id": 26062501,
       "title": "V4.55 Release Notes",
       "date": "June 25 2026",
@@ -1579,29 +1639,29 @@
       "bannerColor": "#ffffff",
       "description": "",
       "updates": [
-            [
+        [
           "Morph GUI improvements",
           "good",
           "> adjustments, image settings, and info are now collapsed under an advanced settings button.\npreview zoom has been replaced with an enlarge preview feature (it will get a zoom and nametag feature in future updates)\nimage results no longer have a white background when transparent"
-         ],
-           [
+        ],
+        [
           "Fixes morph sounds.",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "Some optimizations/performance improvements",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "Removed egghunt sign in the lobby since it ended.",
           "good",
           "Promocode: 5th"
-         ]
+        ]
       ]
     },
-      {
+    {
       "id": 26062201,
       "title": "V4.54d Release Notes",
       "date": "June 22 2026",
@@ -1609,29 +1669,29 @@
       "bannerColor": "#ffffff",
       "description": "Fixes, optimizations...",
       "updates": [
-            [
+        [
           "Fixes morph/emote sound issues.",
           "good",
           ""
-         ],
-           [
+        ],
+        [
           "Fixes boombox GUI.",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "Fixes 'met the owner' badge.",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "Optimizations/performance improvements: Roblox car and CLS55 (other vehicles to be optimized in the next updates), etc.",
           "good",
           "more fps wow"
-         ]
+        ]
       ]
     },
-      {
+    {
       "id": 26061501,
       "title": "V4.54c Release Notes",
       "date": "June 15 2026",
@@ -1639,29 +1699,29 @@
       "bannerColor": "#ffffff",
       "description": "",
       "updates": [
-            [
-          "UX Improvements: Renamed certain menus, relocated favorite/save morph button ",
+        [
+          "UX Improvements: Renamed certain menus, relocated favorite/save morph button",
           "good",
           ""
-         ],
-           [
+        ],
+        [
           "Feedback/reports now have a 1-minute cooldown.",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "You can now buy points with Robux.",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "(supporter+) Bus dot matrix displays have been improved (no more weird effects when zooming out)",
           "good",
           ""
-         ]
+        ]
       ]
     },
-        {
+    {
       "id": 26061401,
       "title": "V4.54b Release Notes",
       "date": "June 14 2026",
@@ -1669,29 +1729,29 @@
       "bannerColor": "#ffffff",
       "description": "More bug fix",
       "updates": [
-            [
+        [
           "Fixed issues with animated morphs, disappearing configurations, and morph sounds.",
           "good",
           "If this still happens, let us know."
-         ],
-             [
+        ],
+        [
           "Fixed item deposit machine in the city.",
           "good",
           "supporterM and above can use btw."
-         ],
-          [
+        ],
+        [
           "New commands for supporterM: plateregion and customplate",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "Morph emotes now trigger instantly (for the client)",
           "good",
           ""
-         ]
+        ]
       ]
     },
-       {
+    {
       "id": 26061301,
       "title": "V4.54a Release Notes",
       "date": "June 13 2026",
@@ -1699,24 +1759,24 @@
       "bannerColor": "#ffffff",
       "description": "Bub fix",
       "updates": [
-            [
+        [
           "Fixed issues with morphing (delays, etc)",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "Added a new map: Legacy lobby",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "I forgor",
           "good",
           ""
-         ]
+        ]
       ]
     },
-       {
+    {
       "id": 26061201,
       "title": "V4.54 Release Notes",
       "date": "June 12 2026",
@@ -1724,44 +1784,44 @@
       "bannerColor": "#ffffff",
       "description": "Points economy updates: they finally have a purpose!",
       "updates": [
-                 [
+        [
           "Introducing consumable items",
           "verygood",
           "You buy certain amount of uses (e.g. 5 uses of bloxy cola) for points. Each time you activate the item, uses will run out."
-                 ],
-          [
+        ],
+        [
           "New items: Watermelon, Tom's Beans, Hot Chocolate, Smore, Cheeseburger",
           "good",
           "Expect more items soon!"
-          ],
-           [
+        ],
+        [
           "Fixed prop volume not excluding local player, and morph sounds are now quieter.",
           "good",
           ""
-         ],
-         [
+        ],
+        [
           "Done some improvements to the right panel of the morph GUI.",
           "good",
           "Makes things easier/understandable."
-         ],
-            [
+        ],
+        [
           "Fixed issues with morphing (delays, etc)",
           "good",
           ""
-         ],
-             [
+        ],
+        [
           "Fixed the 'void respawn' issue with morphs (e.g. when falling below destroy height)",
           "good",
           ""
-         ],
-          [
+        ],
+        [
           "Fixed issues with tutorial (if there were any)",
           "good",
           ""
-         ]
+        ]
       ]
     },
-      {
+    {
       "id": 26060701,
       "title": "V4.53a Release Notes",
       "date": "June 7 2026",
@@ -1769,14 +1829,14 @@
       "bannerColor": "#ffffff",
       "description": "Rules GUI improvement. That's it for now! (tiny update yet so big)",
       "updates": [
-                 [
+        [
           "Rules GUI - Reduced agree timeout to 4 seconds and removed checking each rule for new players",
           "verygood",
           "Makes things easier for everyone!"
-         ]
+        ]
       ]
     },
-       {
+    {
       "id": 26060501,
       "title": "V4.53 Release Notes",
       "date": "June 5 2026",
@@ -1784,54 +1844,54 @@
       "bannerColor": "#ffffff",
       "description": "Morph saving/favoriting is here! + fixes/other stuff",
       "updates": [
-                 [
+        [
           "You can now take or apply someone's morph by clicking on them. The GUI also allows you to report the player.",
           "verygood",
           "You can disable copying in the morph GUI > right panel > image settings"
-         ],
-           [
+        ],
+        [
           "Share ID has been replaced with 'Allow Copying' (if disabled, other players won't be able to apply/take your morph.",
           "good",
           ""
         ],
-          [
+        [
           "Nametag configs now save to recent/favorite morphs.",
           "good",
           ""
         ],
-          [
+        [
           "Tutorial has been improved. It will guide you more.",
           "good",
           ""
         ],
- [
+        [
           "Emote/state sounds limit has been increased to 15 seconds.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed various issues with morph sounds.",
           "good",
           ""
         ],
-         [
+        [
           "You can now favorite morphs.",
           "good",
           ""
         ],
-          [
+        [
           "GUI Improvements: report, feedback, etc.",
           "good",
           ""
         ],
-         [
+        [
           "Sunsetted certain options from the settings to reduce clutter.",
           "good",
           "Topbar click effect, Click/notification/error sound IDs, notification style, UI Font weight, etc."
         ]
       ]
     },
-         {
+    {
       "id": 26053101,
       "title": "V4.52 Release Notes",
       "date": "May 31 2026",
@@ -1839,49 +1899,49 @@
       "bannerColor": "#ffffff",
       "description": "More stuff and fixes",
       "updates": [
-                 [
+        [
           "You can now add sounds to sprite states/emotes.",
           "verygood",
           "muteradio will mute them as well."
-         ],
-           [
+        ],
+        [
           "New maps: Backrooms, Content Creator Room",
           "good",
           ""
         ],
- [
+        [
           "5 new eggs. Collect them while the event is still here!",
           "good",
           "If you didn't know, when you collect an egg, you earn 15 points."
         ],
-         [
+        [
           "<s>When morphing into an animated morph, if flashing is detected, the morph will be automatically spoilered to reduce epilepsy.</s>",
           "good",
           "False positives happened, this was removed."
         ],
-         [
+        [
           "Booth images can be spoilered.",
           "good",
           ""
         ],
-          [
+        [
           "Spoilered morphs will only show the spoiler button/blur to other players.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue where sliding doors in the city map wouldn't detect morphs.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue with the likes board in the lobby showing incorrect values.",
           "good",
           ""
         ]
       ]
     },
-       {
+    {
       "id": 26052301,
       "title": "V4.51b Release Notes",
       "date": "May 23 2026",
@@ -1889,39 +1949,39 @@
       "bannerColor": "#ffffff",
       "description": "Some improvements and fixes, again.",
       "updates": [
-                 [
+        [
           "Fixed an issue with auto morph and recent morph configurations not automatically applying after joining in the morph GUI.",
           "good",
           ""
-         ],
-           [
+        ],
+        [
           "Tutorial fixed - again.",
           "good",
           "Fixed auto scrolling, and improving it so it converts/funnels more players"
         ],
- [
+        [
           "Fixed an issue where unequipping the behavior card prop would break the text sign editing gui.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed issues with booth configuration.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed issues with the morph GUI (crop drag, etc).",
           "good",
           ""
         ],
-          [
+        [
           "Topbar hints fixed.",
           "good",
           ""
         ]
       ]
     },
-     {
+    {
       "id": 26052201,
       "title": "V4.51a Release Notes",
       "date": "May 22 2026",
@@ -1929,34 +1989,34 @@
       "bannerColor": "#ffffff",
       "description": "Some improvements and fixes.",
       "updates": [
-                 [
+        [
           "Added a photosensitivity mode in settings",
           "good",
           "Animated morphs, signs, and booths will be limited to 2 FPS to reduce flickering and rapid motion."
-         ],
-           [
+        ],
+        [
           "Improved the tutorial feature.",
           "good",
           "It now guides you more to avoid confusion."
         ],
- [
+        [
           "Switching from static to animated will automatically set the front image to the default state if not configured/empty.",
           "good",
           ""
         ],
-         [
+        [
           "Chat has been fixed - OpenTextChatService reverted to TextChatService.",
           "good",
           ""
         ],
-         [
+        [
           "Pressing save in the configure animation window now closes the window.",
           "good",
           ""
         ]
       ]
     },
-     {
+    {
       "id": 26052101,
       "title": "V4.51 Release Notes",
       "date": "May 21 2026",
@@ -1964,49 +2024,49 @@
       "bannerColor": "#ffffff",
       "description": "Bug fixes and onboarding improvement",
       "updates": [
-           [
+        [
           "Implenented a tutorial feature which guides you through the morph GUI.",
           "verygood",
           "Most people find it confusing, this should help them. Let us know if it doesn't."
         ],
-         [
+        [
           "Fixed an issue where unclaimed booths would leave the 'player's booth' text instead of resetting it.",
           "good",
           "This might make them easier to find for some."
-         ],
- [
+        ],
+        [
           "Fixed an issue where nametag colors/fonts wouldn't save properly.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue where you couldn't morph into CW morphs",
           "good",
           ""
         ],
-         [
+        [
           "Fixed issues with the morph gui and other GUIs",
           "good",
           ""
         ],
-             [
+        [
           "Patched a vulnerability allowing new players to bypass image restictions by using animated image type.",
           "good",
           "We don't want 'them' to find out about this and shock everyone with bypassed decals..."
         ],
-         [
+        [
           "Fixed an issue where text sign couldn't be editable and eggs couldn't be collected after respawning sometimes.",
           "good",
           ""
         ],
-           [
+        [
           "Fixed issues with the chat window (whispering, etc)",
           "good",
           ""
         ]
       ]
     },
-      {
+    {
       "id": 26051901,
       "title": "V4.5a Release Notes",
       "date": "May 19 2026",
@@ -2014,34 +2074,34 @@
       "bannerColor": "#ffffff",
       "description": "Bug and user experience fixes. Please let us know of other bugs - we will fix them.",
       "updates": [
-           [
+        [
           "Fixed playtime plummeting down (those who were affected now have it fixed)",
           "verygood",
           ""
         ],
-         [
+        [
           "Renamed certain options/tabs in the morph GUI (e.g. overhead > nametag, spritesheet > animation)",
           "verygood",
           "This might make them easier to find for some."
-         ],
- [
+        ],
+        [
           "Added 3 premade spritesheet morphs for new players after this update.",
           "verygood",
           "2 of them which were submitted for the spritesheet contest event in the community server - by FortunateBenAlt, CitrusDarling362."
         ],
-         [
+        [
           "Fixed issues with font dropdowns not initializing in the morph > nametag gui",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue where spritesheet auto-detect (when selecting certain marketplace images) got the parameters wrong.",
           "good",
           ""
         ]
       ]
     },
-      {
+    {
       "id": 26051801,
       "title": "V4.5 Release Notes",
       "date": "May 18 2026",
@@ -2049,27 +2109,27 @@
       "bannerColor": "#ffffff",
       "description": "Phase 1 of the update everyone's been waiting for...\nStuff like city expansion, new vehicles, transit system, and features/revamps will come in the next phases.",
       "updates": [
-           [
+        [
           "The Multiverse Scavenger Hunt!",
           "verygood",
           "Ends on June 20. Explore & find hundreds of hidden eggs, and earn points!"
         ],
-         [
+        [
           "Introducing the spritesheet system",
           "verygood",
           "You can now have animated morphs, signs, and booths! For animated morphs, they support states (idle, walk, run, jump/fall, swim, climb) and emote/action slots.\n2 emote slots are free, get more with supporter memberships in market.\nYou can toggle whether to loop animations, play in reverse, flip, or be pixelated.\nFor states, you can have stills (1 row and column).\nEmotes are activated with the hotbar (toggle between inventory and emotes) with 1-0 keys, just like the inventory.\nStates and emotes are only for morphs. Idle/default state is applied to sign and booth.\nYou can also crop sprites (per state/emote) in case adjusting the main parameters isn't enough."
         ],
- [
+        [
           "Revamped the morph GUI",
           "verygood",
           "The GUI has been improved. Better scaling across devices, UX improvements, and more.\nYou can also crop images.\nRP Name tab is now called Overhead.\nStroke transparency option replaced with 'Stroke Width'."
         ],
-         [
+        [
           "New morph system features",
           "good",
           "Spoiler images (press to reveal)\nflip back side of image\nand have 1-sided morph (camera-facing/nextbot-style)."
         ],
-         [
+        [
           "Bug fixes",
           "good",
           "Playerlist, audio library pages, changelogs text, Bus displays & IBIS, Adonis Admin logs window"
@@ -2081,7 +2141,7 @@
         ]
       ]
     },
-     {
+    {
       "id": 26031801,
       "title": "V4.49z Release Notes",
       "date": "March 18 2026",
@@ -2089,29 +2149,29 @@
       "bannerColor": "#ffffff",
       "description": "Probably the last update before V4.5.",
       "updates": [
-           [
+        [
           "The audio library has been revamped.",
           "verygood",
           "UI revamp, more features such as recent audios, repeat mode, next/previous, advanced search filters, dragging, minimizing.\nThe UI also themes based on audio album covers."
         ],
-         [
+        [
           "The Baconify Exclusives category in the audio library is now searchable and has pagination.",
           "good",
           "It will also receive more audios over time."
         ],
- [
+        [
           "Fixed some false positives with messages/text being blocked.",
           "good",
           "Stuff like Spanish* or *combine* no longer gets blocked."
         ],
-         [
+        [
           "Fixed some other issues/bugs.",
           "good",
           ""
         ]
       ]
     },
-          {
+    {
       "id": 26030801,
       "title": "V4.49y Release Notes",
       "date": "March 8 2026",
@@ -2119,59 +2179,59 @@
       "bannerColor": "#ffffff",
       "description": "UI fixes, improvements/optimizations.",
       "updates": [
-           [
+        [
           "Fixed false positives with messages/text/queries being blocked.",
           "good",
           "Example. 'oh gosh its' and 'get water' would be blocked because they contain a bad word. Should no longer happen"
         ],
- [
+        [
           "Done some optimization/performance improvements.",
           "good",
           "Morphs - crowded areas will lag less. And other stuff."
         ],
-         [
+        [
           "Added 2 new vehicles: BNS Arc-M5 E60, WV Hatch TDI",
           "good",
           ""
         ],
-           [
+        [
           "Enabled collision between most vehicles.",
           "good",
           "Stuff like pit maneuvers are now possible. Collisions may be disabled during certain events hosted by the creator (me)."
         ],
-           [
+        [
           "Done some improvements to vehicles.",
           "good",
           "CLS55: gauge cluster replaced, cluster and buttons now light up when low/high beams are on, instead of when 'running' lights are on."
         ],
-           [
+        [
           "Done some changes to vehicle performance/tune.",
           "good",
           "Working on 1:1/close to 1:1 vehicle performance/tune parity, such as 0-100km/h. Some vehicles will be slower, some faster. Not final."
         ],
-          [
+        [
           "Done some improvements to the morph and menu GUI.",
           "good",
           "Mainly sizing and layouts, so it's good on mobile and desktop."
         ],
-         [
+        [
           "Changed lighting style in lobby and city.",
           "good",
           "Might look better."
         ],
-             [
+        [
           "Overhead GUI rainbow tags are now a static gradient.",
           "good",
           ""
         ],
-          [
+        [
           "Fixed an issue where certain supporterM commands would make tools invisible.",
           "good",
           ""
         ]
       ]
     },
-      {
+    {
       "id": 26012501,
       "title": "V4.49x Release Notes",
       "date": "January 25 2026",
@@ -2179,39 +2239,39 @@
       "bannerColor": "#ffffff",
       "description": "Patches and fixes.",
       "updates": [
-           [
+        [
           "Fixed false positives with messages/text/queries being blocked.",
           "good",
           "Example. 'oh gosh its' and 'get water' would be blocked because they contain a bad word. Should no longer happen"
         ],
- [
+        [
           "Fixed an issue where morphing while flying would result in the morph being wrongly positioned.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed issues with the player list (unresponsive/not loading)",
           "good",
           ""
         ],
-         [
+        [
           "Done some small changes to the city map.",
           "good",
           "There's now a driving test yard next to the parking lot 2."
         ],
-          [
+        [
           "Made some UIs smaller.",
           "good",
           "They were too big. (notifications, inventory, etc)"
         ],
-         [
+        [
           "Overhauling moderation tools - Part 1",
           "good",
           "Doesn't bring much to regular players other than reports being more effective since it's more convenient for staff."
         ]
       ]
     },
-     {
+    {
       "id": 26011801,
       "title": "V4.49w Hotfix",
       "date": "January 18 2026",
@@ -2219,34 +2279,34 @@
       "bannerColor": "#ffffff",
       "description": "Fixes. V4.5 is reserved for a major update. that's why we're doing v.4.49[letter]",
       "updates": [
-           [
+        [
           "Possibly fixed issues with data saving (playtime)",
           "good",
           ""
         ],
- [
+        [
           "Fixed an issue where favoriting audios and certain audio library features didn't work",
           "verygood",
           "I have reviewed Roblox's documentation again. Turns out this restriction wasn't needed."
         ],
-         [
+        [
           "Fixed an issue where player list badges wouldn't load.",
           "good",
           ""
         ],
-         [
+        [
           "Auto morph has been fixed.",
           "good",
           ""
         ],
-         [
-          "Done some improvements to vehicles. ",
+        [
+          "Done some improvements to vehicles.",
           "good",
           "Mainly staff-only vehicles, vehicle sounds, and paint on the RS6 and RS7"
         ]
       ]
     },
-     {
+    {
       "id": 26011401,
       "title": "V4.49w Release Notes",
       "date": "January 14 2026",
@@ -2254,44 +2314,44 @@
       "bannerColor": "#ffffff",
       "description": "Some patches and fixes.",
       "updates": [
-           [
+        [
           "Commands can be used without chat on non-keyboard devices.",
           "good",
           "There's now a button to open the console/command bar on the bottom right."
         ],
- [
+        [
           "Modifying RP names/bios, booth text, and text signs no longer require you to chat.",
           "verygood",
           "I have reviewed Roblox's documentation again. Turns out this restriction wasn't needed."
         ],
-         [
+        [
           "Fixed issues with the player list.",
           "good",
           ""
         ],
-         [
+        [
           "The player list now has icons indicating regarding chat restrictions. See below.",
           "good",
           ""
         ],
-         [
+        [
           "About overhead/player icons and hidden messages (roblox's age segregation update):",
           "good",
           ""
         ],
-         [
+        [
           "🔒 and 'Hidden by safety settings' means you and the player can't communicate with you.",
           "good",
           ""
         ],
-         [
+        [
           "🔇 means the player can't chat at all.",
           "good",
           ""
         ]
       ]
     },
-     {
+    {
       "id": 26011301,
       "title": "V4.49v Hotfix",
       "date": "January 13 2026",
@@ -2299,44 +2359,44 @@
       "bannerColor": "#ffffff",
       "description": "Fixed game-breaking bugs.",
       "updates": [
-           [
+        [
           "Fixed an issue where player data wouldn't save or sometimes load.",
           "good",
           ""
         ],
- [
+        [
           "Possibly fixed an issue where mute/lock icons wouldn't show on the overhead.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue where the player list becomes unresponsive.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue with notifications.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue with promocodes.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed map teleporting.",
           "good",
           ""
         ],
-         [
+        [
           "Fixed an issue where 'hidden by safety settings' messages wouldn't show.",
           "good",
           ""
         ]
       ]
     },
-        {
+    {
       "id": 26010401,
       "title": "V4.49v Release Notes",
       "date": "January 4 2026",
@@ -2344,59 +2404,59 @@
       "bannerColor": "#ffffff",
       "description": "Bug fixes, some new things",
       "updates": [
-           [
+        [
           "Fixed an issue where mute/lock icons wouldn't show on the overhead.",
           "good",
           ""
         ],
-    [
+        [
           "Text sign is now a starter prop.",
           "good",
           "If you can't chat, you'll have an emoji picker (curated list of emojis, image-based so it's compliant)"
         ],
-          [
+        [
           "Added new props: Question Mark, Gift, Riot Shield, and Money Bag.",
           "good",
-         ""
+          ""
         ],
-         [
-          "Editing the image sign is now done via the morph GUI. ",
+        [
+          "Editing the image sign is now done via the morph GUI.",
           "good",
-         ""
+          ""
         ],
-         [
+        [
           "Overhauled first person camera system for vehicles",
           "good",
-         "Passengers can now go into first person mode (V on keyboard, R3 on controller, and a button for mobile users)\nSlight improvements (camera moves along with g-forces)"
+          "Passengers can now go into first person mode (V on keyboard, R3 on controller, and a button for mobile users)\nSlight improvements (camera moves along with g-forces)"
         ],
-         [
+        [
           "Fixed some issues with the playerlist. Frames are now colored based on the avatar icon.",
           "good",
-         ""
+          ""
         ],
-               [
+        [
           "Fixed an issue where certain number/license plates would show up as placeholders. (US-123-nil)",
           "good",
-         ""
+          ""
         ],
-               [
+        [
           "Done some optimizations to the city and school map.",
           "good",
-         ""
+          ""
         ],
-               [
+        [
           "Playback speed is now limited to 0.8-1.2 to mitigate audio bypasses (chipmunk method)",
           "good",
-         ""
+          ""
         ],
         [
           "[Staff] Fixed an issue where the staff room couldn't be teleported to.",
           "good",
-         ""
+          ""
         ]
       ]
     },
-      {
+    {
       "id": 26010301,
       "title": "TMP Status Update",
       "date": "January 3 2026",
@@ -2404,24 +2464,24 @@
       "bannerColor": "#ffffff",
       "description": "TMP IS BACK ONLINE! Stability & Compliance Patch.",
       "updates": [
-           [
+        [
           "Removed Staff-Player Chat Override.",
           "bad",
           "Required to comply with new Platform Safety Standards. Staff can no longer bypass age-gating blocks."
         ],
-    [
+        [
           "Critical Backend Security Fixes.",
           "good",
           "Patched internal systems to prevent future auto-moderation suspensions."
         ],
-          [
+        [
           "Upcoming: Non-Verbal RP Tools.",
           "good",
-         "We are working on new items and emotes that allow you to express yourself and RP without text."
+          "We are working on new items and emotes that allow you to express yourself and RP without text."
         ]
       ]
     },
-      {
+    {
       "id": 25122301,
       "title": "V4.49u Release Notes",
       "date": "December 31 2025",
@@ -2429,178 +2489,176 @@
       "bannerColor": "#ffffff",
       "description": "Last update of this year. Issue fixes.",
       "updates": [
-                       [
+        [
           "Happy New Year from TMP!",
           "verygood",
           "The main event will be from 10:00 PM - 2:00 AM (Polish Time / CET / GMT+1)."
         ],
-            [
+        [
           "Addressed false positives of the filter system",
           "good",
           "These words shouldn't be blocked anymore: scrapped, simple, etc."
         ],
-          [
+        [
           "Fixed issues where the RP name would not apply",
           "good",
           "Not sure if it's actually fixed. Let me know."
         ],
-          [
+        [
           "Fixed issues with the overhead GUI.",
           "good",
           "Positioning should be better."
         ],
-          [
+        [
           "Fixed issues regarding morphs.",
           "good",
           "This includes dissapearing morphs, and wrongly positioned morphs."
         ],
-                                [
+        [
           "Preparing for the age-gating updates (forgot to implement it earlier)",
           "good",
           "Beginning from January 2026, users will be required to verify their age in order to chat, and will be only to chat within similar/close age grouos. The overhead (next to username) will indicate if the user can't globally chat, or can't communicate with you/you can't communicate with them. Messages sent from different age groups will show in the chat as hidden."
         ],
-                   [
+        [
           "If you can't chat, RP Name/Bio and text sign features won't be available.",
           "kindabad",
           ""
         ],
-           [
+        [
           "Boombox ID now shows properly.",
           "good",
           ""
         ]
-    
       ]
     },
-           {
+    {
       "id": 25122802,
       "title": "V4.49t Hotfix + info",
-      "date": "December 28 2025 (2)",
+      "date": "December 28 2025",
       "imageBanner": "rbxassetid://16486648968",
       "bannerColor": "#ffffff",
       "description": "Hotfix and additional info.",
       "updates": [
-            [
+        [
           "Fixed false positives with the filter system",
           "good",
           ""
         ],
-           [
+        [
           "Fixed issues with RP name/bio",
           "good",
           ""
         ],
-             [
+        [
           "Fixed the muteradio command",
           "good",
           ""
         ],
-             [
+        [
           "Morphs and booths won't be affected by lighting",
           "good",
           ""
         ],
-             [
+        [
           "Other fixes",
           "good",
           "Such as vehicle controls, "
         ],
         [
-  "TMP chat markdown",
-  "info",
-  "***bold italic***"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "*italic*"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "**bold**"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "~~strikethrough~~"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "`code`"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "__underline__"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "==yellowish text=="
-],
-[
-  "TMP chat markdown",
-  "info",
-  "{{red: text}}"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "{{blue: text}}"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "{{green: text}}"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "{{purple: text}}"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "{{cyan: text}}"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "!!orange text!!"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "~grey text~"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "^small text^"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "##big text##"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "$$italic font$$"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "@@scary font@@"
-],
-[
-  "TMP chat markdown",
-  "info",
-  "||highwaygothic font||"
-]
-
+          "TMP chat markdown",
+          "good",
+          "***bold italic***"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "*italic*"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "**bold**"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "~~strikethrough~~"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "`code`"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "__underline__"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "==yellowish text=="
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "{{red: text}}"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "{{blue: text}}"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "{{green: text}}"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "{{purple: text}}"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "{{cyan: text}}"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "!!orange text!!"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "~grey text~"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "^small text^"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "##big text##"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "$$italic font$$"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "@@scary font@@"
+        ],
+        [
+          "TMP chat markdown",
+          "good",
+          "||highwaygothic font||"
+        ]
       ]
     }
   ]
